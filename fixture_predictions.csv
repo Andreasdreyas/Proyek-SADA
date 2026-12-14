@@ -1,0 +1,271 @@
+Fixture ID,Pekan,Kickoff,Tim Tuan Rumah,Tim Tamu,RF-Klasifikasi | Prediksi,RF-Klasifikasi | Away Win (%),RF-Klasifikasi | Draw (%),RF-Klasifikasi | Home Win (%),SVM-Klasifikasi | Prediksi,SVM-Klasifikasi | Away Win (%),SVM-Klasifikasi | Draw (%),SVM-Klasifikasi | Home Win (%),KNN-Klasifikasi | Prediksi,KNN-Klasifikasi | Away Win (%),KNN-Klasifikasi | Draw (%),KNN-Klasifikasi | Home Win (%)
+111,12,2026-11-27 20:00:00,Nottingham Forest FC,Chelsea FC,Away Win,41.1,28.4,30.5,Home Win,23.2,26.4,50.4,Away Win,46.2,21.2,32.7
+112,12,2026-11-28 15:00:00,Leeds United FC,Coventry City FC,Home Win,21.0,37.5,41.5,Home Win,28.9,24.1,46.9,Home Win,28.8,15.1,56.1
+113,12,2026-11-28 15:00:00,Manchester United FC,Brentford FC,Away Win,33.9,33.7,32.4,Draw,27.6,37.2,35.3,Draw,28.5,36.3,35.2
+114,12,2026-11-28 17:30:00,Ipswich Town FC,Aston Villa FC,Home Win,30.2,27.7,42.1,Home Win,31.1,22.9,45.9,Home Win,25.2,29.4,45.4
+115,12,2026-11-29 12:00:00,Everton FC,Liverpool FC,Away Win,47.3,25.3,27.4,Home Win,26.2,28.9,44.9,Away Win,38.4,37.8,23.8
+116,12,2026-11-29 14:05:00,Fulham FC,AFC Bournemouth,Away Win,35.1,30.5,34.4,Home Win,32.6,24.9,42.5,Home Win,23.4,37.9,38.7
+117,12,2026-11-29 14:05:00,Brighton & Hove Albion FC,Newcastle United FC,Home Win,16.9,37.2,45.9,Home Win,25.9,26.9,47.3,Home Win,17.7,26.4,55.9
+118,12,2026-11-29 14:05:00,Sunderland AFC,Tottenham Hotspur FC,Away Win,44.2,24.6,31.2,Home Win,29.5,20.7,49.8,Away Win,39.1,25.7,35.1
+119,12,2026-11-29 14:05:00,Crystal Palace FC,Hull City AFC,Home Win,28.7,26.5,44.9,Home Win,29.2,26.4,44.4,Home Win,25.2,23.7,51.1
+120,12,2026-11-29 16:30:00,Arsenal FC,Manchester City FC,Home Win,20.7,36.8,42.5,Home Win,38.8,17.9,43.4,Home Win,18.3,27.1,54.6
+121,13,2026-12-01 20:00:00,Coventry City FC,Ipswich Town FC,Home Win,26.5,27.1,46.3,Home Win,30.2,20.4,49.4,Home Win,22.1,13.9,64.0
+122,13,2026-12-02 19:30:00,Liverpool FC,Sunderland AFC,Home Win,15.8,29.0,55.2,Home Win,30.7,31.2,38.2,Home Win,21.7,29.4,48.9
+123,13,2026-12-02 19:30:00,Hull City AFC,Nottingham Forest FC,Home Win,26.7,35.6,37.7,Home Win,35.1,25.2,39.8,Home Win,24.6,37.1,38.3
+124,13,2026-12-02 19:30:00,Chelsea FC,Crystal Palace FC,Home Win,16.7,30.7,52.6,Home Win,33.3,27.8,38.9,Home Win,13.0,26.1,60.8
+125,13,2026-12-02 19:30:00,Manchester City FC,Leeds United FC,Home Win,16.1,17.7,66.2,Home Win,37.1,19.6,43.3,Home Win,19.6,13.7,66.7
+126,13,2026-12-02 20:15:00,Aston Villa FC,Everton FC,Home Win,28.6,30.3,41.1,Home Win,25.4,27.2,47.4,Home Win,36.9,21.8,41.4
+127,13,2026-12-02 20:15:00,Brentford FC,Arsenal FC,Away Win,37.2,26.4,36.5,Home Win,26.5,20.7,52.8,Away Win,41.4,23.5,35.1
+128,13,2026-12-02 20:15:00,Newcastle United FC,Manchester United FC,Draw,24.0,41.6,34.3,Home Win,31.9,28.0,40.1,Draw,27.9,45.7,26.4
+129,13,2026-12-02 20:15:00,AFC Bournemouth,Brighton & Hove Albion FC,Home Win,34.5,25.0,40.5,Home Win,30.0,18.9,51.1,Home Win,24.7,10.8,64.4
+130,13,2026-12-03 20:00:00,Tottenham Hotspur FC,Fulham FC,Home Win,22.5,32.2,45.3,Home Win,25.7,31.6,42.7,Home Win,35.0,19.0,46.0
+131,14,2026-12-05 12:30:00,Chelsea FC,Liverpool FC,Away Win,37.4,27.2,35.3,Home Win,26.3,27.8,45.8,Home Win,31.6,30.1,38.3
+132,14,2026-12-05 15:00:00,Manchester United FC,Coventry City FC,Home Win,20.6,20.9,58.4,Home Win,36.5,26.3,37.2,Home Win,12.0,28.6,59.4
+133,14,2026-12-05 15:00:00,Leeds United FC,Ipswich Town FC,Home Win,15.7,39.4,44.9,Home Win,33.4,25.2,41.4,Home Win,17.0,31.7,51.2
+134,14,2026-12-05 15:00:00,AFC Bournemouth,Hull City AFC,Home Win,15.4,17.0,67.7,Home Win,30.7,22.2,47.0,Home Win,17.5,15.0,67.5
+135,14,2026-12-05 15:00:00,Aston Villa FC,Crystal Palace FC,Home Win,17.9,40.7,41.3,Home Win,36.4,22.8,40.8,Home Win,16.2,35.2,48.6
+136,14,2026-12-05 17:30:00,Nottingham Forest FC,Brighton & Hove Albion FC,Away Win,43.1,25.9,31.0,Home Win,22.2,33.6,44.3,Away Win,37.0,29.0,34.1
+137,14,2026-12-05 20:00:00,Brentford FC,Manchester City FC,Home Win,30.7,30.2,39.1,Home Win,25.8,22.2,52.1,Home Win,30.9,28.6,40.6
+138,14,2026-12-06 14:00:00,Newcastle United FC,Sunderland AFC,Home Win,27.1,34.2,38.7,Home Win,27.0,31.9,41.0,Home Win,34.6,18.3,47.1
+139,14,2026-12-06 14:00:00,Everton FC,Fulham FC,Home Win,26.9,32.8,40.3,Home Win,28.0,26.3,45.7,Home Win,27.6,23.9,48.5
+140,14,2026-12-06 16:30:00,Tottenham Hotspur FC,Arsenal FC,Away Win,41.0,29.7,29.3,Home Win,24.8,24.4,50.7,Away Win,40.5,24.4,35.1
+141,15,2026-12-12 15:00:00,Ipswich Town FC,Newcastle United FC,Home Win,29.8,25.8,44.4,Home Win,27.8,24.1,48.1,Home Win,30.1,16.1,53.8
+142,15,2026-12-12 15:00:00,Liverpool FC,Leeds United FC,Home Win,19.9,22.2,57.9,Home Win,28.6,29.8,41.6,Home Win,21.2,15.4,63.4
+143,15,2026-12-12 15:00:00,Fulham FC,Brentford FC,Home Win,32.7,31.6,35.7,Home Win,28.9,28.6,42.5,Home Win,28.8,25.1,46.1
+144,15,2026-12-12 17:30:00,Manchester City FC,Chelsea FC,Home Win,19.1,30.8,50.1,Home Win,28.5,22.8,48.6,Home Win,28.9,10.8,60.3
+145,15,2026-12-13 14:00:00,Sunderland AFC,Nottingham Forest FC,Home Win,28.9,24.5,46.6,Home Win,33.8,25.3,40.9,Home Win,30.7,26.0,43.3
+146,15,2026-12-13 14:00:00,Brighton & Hove Albion FC,Everton FC,Home Win,16.0,33.1,50.8,Home Win,28.2,29.8,42.1,Home Win,30.6,17.9,51.5
+147,15,2026-12-13 14:00:00,Arsenal FC,AFC Bournemouth,Home Win,18.4,22.6,59.1,Home Win,27.1,22.7,50.2,Home Win,27.5,12.1,60.4
+148,15,2026-12-13 16:30:00,Coventry City FC,Aston Villa FC,Home Win,33.3,25.5,41.2,Home Win,27.5,22.1,50.5,Home Win,29.5,15.6,54.9
+149,15,2026-12-13 19:00:00,Crystal Palace FC,Manchester United FC,Away Win,43.6,28.9,27.5,Home Win,25.7,34.3,40.0,Draw,36.3,38.9,24.8
+150,15,2026-12-14 20:00:00,Hull City AFC,Tottenham Hotspur FC,Away Win,35.8,28.5,35.7,Home Win,40.7,18.2,41.1,Draw,32.7,34.6,32.7
+151,16,2026-12-19 12:30:00,Brentford FC,Newcastle United FC,Home Win,21.3,32.6,46.1,Home Win,30.8,23.9,45.4,Home Win,20.7,23.9,55.4
+152,16,2026-12-19 15:00:00,Leeds United FC,Fulham FC,Draw,24.9,39.1,36.0,Home Win,31.3,27.2,41.5,Home Win,32.4,25.1,42.5
+153,16,2026-12-19 15:00:00,Manchester City FC,Hull City AFC,Home Win,13.9,19.0,67.1,Home Win,38.3,20.0,41.7,Home Win,9.8,18.4,71.9
+154,16,2026-12-19 15:00:00,AFC Bournemouth,Coventry City FC,Home Win,16.8,36.2,46.9,Home Win,30.9,26.0,43.1,Home Win,22.7,24.1,53.2
+155,16,2026-12-19 17:30:00,Liverpool FC,Tottenham Hotspur FC,Home Win,22.0,28.3,49.7,Home Win,27.8,23.6,48.7,Home Win,23.7,14.0,62.3
+156,16,2026-12-20 14:00:00,Brighton & Hove Albion FC,Ipswich Town FC,Home Win,15.5,33.5,50.9,Home Win,22.9,30.6,46.5,Home Win,22.4,24.7,52.9
+157,16,2026-12-20 14:00:00,Nottingham Forest FC,Everton FC,Home Win,30.1,31.7,38.3,Draw,27.3,39.5,33.3,Home Win,33.7,26.7,39.6
+158,16,2026-12-20 14:00:00,Sunderland AFC,Crystal Palace FC,Home Win,21.5,27.3,51.2,Home Win,33.6,21.9,44.5,Home Win,18.0,22.7,59.3
+159,16,2026-12-20 16:30:00,Arsenal FC,Manchester United FC,Home Win,19.4,32.4,48.2,Home Win,37.5,23.1,39.4,Home Win,15.3,34.2,50.5
+160,16,2026-12-21 20:00:00,Chelsea FC,Aston Villa FC,Home Win,26.2,20.9,52.9,Home Win,27.2,25.5,47.3,Home Win,30.6,10.5,58.8
+161,17,2026-12-26 12:30:00,Aston Villa FC,Leeds United FC,Home Win,34.3,30.5,35.2,Home Win,22.8,28.0,49.2,Home Win,34.9,23.9,41.2
+162,17,2026-12-26 15:00:00,Everton FC,Sunderland AFC,Home Win,20.9,39.0,40.1,Home Win,28.3,25.0,46.6,Home Win,24.9,18.8,56.4
+163,17,2026-12-26 15:00:00,Fulham FC,Brighton & Hove Albion FC,Away Win,41.0,23.5,35.6,Home Win,33.1,26.0,40.9,Home Win,30.5,29.1,40.4
+164,17,2026-12-26 15:00:00,Tottenham Hotspur FC,AFC Bournemouth,Home Win,21.4,24.1,54.4,Home Win,30.3,21.6,48.0,Home Win,27.5,10.5,62.0
+165,17,2026-12-26 15:00:00,Ipswich Town FC,Brentford FC,Away Win,40.6,32.1,27.3,Draw,27.9,36.6,35.5,Draw,33.5,40.0,26.5
+166,17,2026-12-26 17:30:00,Hull City AFC,Liverpool FC,Away Win,45.1,25.8,29.1,Home Win,32.8,24.3,42.9,Away Win,39.3,29.4,31.3
+167,17,2026-12-26 20:00:00,Newcastle United FC,Manchester City FC,Away Win,46.7,25.0,28.3,Home Win,23.5,31.4,45.0,Away Win,36.4,29.6,34.0
+168,17,2026-12-27 14:00:00,Coventry City FC,Chelsea FC,Away Win,45.6,24.7,29.7,Home Win,20.4,29.7,50.0,Away Win,47.3,27.5,25.2
+169,17,2026-12-27 16:30:00,Manchester United FC,Nottingham Forest FC,Home Win,26.2,21.3,52.5,Home Win,28.1,25.6,46.3,Home Win,25.4,10.4,64.2
+170,17,2026-12-27 19:00:00,Crystal Palace FC,Arsenal FC,Away Win,49.3,21.0,29.7,Home Win,30.7,26.3,43.0,Away Win,44.5,19.5,36.0
+171,18,2026-12-29 19:30:00,Hull City AFC,Leeds United FC,Home Win,33.6,32.4,34.0,Home Win,29.3,28.9,41.7,Away Win,33.7,32.9,33.4
+172,18,2026-12-29 19:30:00,Tottenham Hotspur FC,Brighton & Hove Albion FC,Home Win,29.1,27.2,43.7,Home Win,26.7,22.9,50.4,Home Win,36.3,17.4,46.3
+173,18,2026-12-29 20:15:00,Everton FC,Manchester City FC,Away Win,43.9,25.4,30.7,Home Win,21.4,22.7,55.8,Home Win,36.4,24.6,39.1
+174,18,2026-12-30 19:30:00,Fulham FC,Arsenal FC,Away Win,44.5,23.8,31.7,Home Win,24.2,17.4,58.4,Away Win,46.4,25.4,28.2
+175,18,2026-12-30 19:30:00,Coventry City FC,Brentford FC,Away Win,45.9,25.6,28.5,Home Win,21.7,35.8,42.5,Away Win,38.6,30.3,31.1
+176,18,2026-12-30 19:30:00,Newcastle United FC,Nottingham Forest FC,Home Win,29.0,23.1,47.9,Home Win,25.4,21.1,53.5,Home Win,31.8,7.6,60.6
+177,18,2026-12-30 19:30:00,Manchester United FC,Sunderland AFC,Home Win,26.3,25.9,47.7,Draw,29.9,35.3,34.8,Home Win,19.7,23.3,57.0
+178,18,2026-12-30 19:30:00,Crystal Palace FC,AFC Bournemouth,Away Win,41.8,30.0,28.2,Away Win,40.3,29.2,30.5,Away Win,39.0,37.3,23.7
+179,18,2026-12-30 20:15:00,Aston Villa FC,Liverpool FC,Away Win,47.2,28.0,24.8,Draw,26.0,41.6,32.4,Away Win,44.9,41.3,13.8
+180,18,2026-12-30 20:15:00,Ipswich Town FC,Chelsea FC,Away Win,44.1,27.2,28.6,Home Win,23.3,30.6,46.2,Away Win,47.9,30.3,21.9
+181,19,2027-01-01 20:00:00,Leeds United FC,Everton FC,Home Win,24.2,33.4,42.5,Home Win,28.3,22.3,49.4,Home Win,28.5,11.6,59.9
+182,19,2027-01-02 12:30:00,Brighton & Hove Albion FC,Manchester United FC,Draw,20.3,42.4,37.3,Home Win,34.6,28.8,36.6,Home Win,26.3,34.7,39.0
+183,19,2027-01-02 15:00:00,Brentford FC,Crystal Palace FC,Home Win,16.2,34.0,49.8,Home Win,35.8,28.3,35.9,Home Win,20.0,37.4,42.5
+184,19,2027-01-02 15:00:00,Arsenal FC,Ipswich Town FC,Home Win,11.7,22.9,65.3,Home Win,35.6,19.9,44.5,Home Win,8.5,15.4,76.1
+185,19,2027-01-02 15:00:00,Sunderland AFC,Hull City AFC,Home Win,28.2,23.9,47.9,Home Win,27.0,23.1,49.9,Home Win,28.7,10.5,60.7
+186,19,2027-01-02 15:00:00,Liverpool FC,Coventry City FC,Home Win,12.1,22.7,65.2,Home Win,33.0,23.9,43.1,Home Win,15.3,20.8,63.9
+187,19,2027-01-02 15:00:00,Nottingham Forest FC,Fulham FC,Home Win,33.2,28.6,38.3,Draw,31.6,41.3,27.1,Away Win,42.1,23.8,34.0
+188,19,2027-01-02 17:30:00,AFC Bournemouth,Aston Villa FC,Home Win,19.1,30.1,50.8,Home Win,33.5,23.2,43.3,Home Win,17.0,30.9,52.1
+189,19,2027-01-03 14:00:00,Chelsea FC,Newcastle United FC,Home Win,26.2,20.4,53.4,Home Win,27.1,26.2,46.7,Home Win,26.1,16.1,57.7
+190,19,2027-01-03 16:30:00,Manchester City FC,Tottenham Hotspur FC,Home Win,21.9,28.5,49.6,Home Win,27.9,24.2,47.9,Home Win,34.1,6.3,59.6
+191,20,2027-01-05 19:30:00,Arsenal FC,Brentford FC,Home Win,14.9,20.1,64.9,Home Win,30.9,20.4,48.7,Home Win,16.8,18.8,64.4
+192,20,2027-01-05 19:30:00,Brighton & Hove Albion FC,AFC Bournemouth,Home Win,24.3,34.7,41.0,Home Win,34.4,27.0,38.6,Home Win,32.6,13.7,53.7
+193,20,2027-01-05 19:30:00,Nottingham Forest FC,Hull City AFC,Home Win,29.5,30.0,40.5,Home Win,27.0,32.1,40.9,Home Win,27.3,17.9,54.9
+194,20,2027-01-05 19:30:00,Everton FC,Aston Villa FC,Home Win,28.2,22.9,48.9,Home Win,28.8,22.5,48.7,Home Win,25.2,10.7,64.1
+195,20,2027-01-05 20:15:00,Sunderland AFC,Liverpool FC,Away Win,48.8,23.2,28.0,Home Win,23.4,29.9,46.7,Draw,35.2,35.3,29.5
+196,20,2027-01-06 19:30:00,Fulham FC,Tottenham Hotspur FC,Home Win,31.4,27.5,41.1,Home Win,29.0,22.2,48.7,Home Win,30.5,22.0,47.5
+197,20,2027-01-06 19:30:00,Crystal Palace FC,Chelsea FC,Away Win,47.8,26.1,26.2,Draw,31.0,35.8,33.2,Draw,32.5,39.3,28.2
+198,20,2027-01-06 19:30:00,Ipswich Town FC,Coventry City FC,Home Win,28.2,23.8,48.0,Home Win,27.9,23.3,48.7,Home Win,31.8,10.5,57.7
+199,20,2027-01-06 20:15:00,Leeds United FC,Manchester City FC,Home Win,31.1,30.5,38.4,Home Win,22.9,25.0,52.1,Draw,31.6,35.2,33.3
+200,20,2027-01-07 20:00:00,Manchester United FC,Newcastle United FC,Home Win,32.5,26.3,41.2,Home Win,25.1,34.7,40.2,Home Win,24.4,15.7,59.9
+201,21,2027-01-16 12:30:00,Coventry City FC,Everton FC,Away Win,41.8,28.8,29.5,Home Win,24.3,28.1,47.5,Home Win,36.2,27.0,36.8
+202,21,2027-01-16 15:00:00,Manchester City FC,Nottingham Forest FC,Home Win,14.0,20.7,65.4,Home Win,33.5,27.3,39.3,Home Win,17.8,19.6,62.6
+203,21,2027-01-16 15:00:00,Chelsea FC,Sunderland AFC,Home Win,20.5,25.4,54.1,Home Win,29.0,28.0,43.0,Home Win,29.7,18.4,52.0
+204,21,2027-01-16 15:00:00,Liverpool FC,Crystal Palace FC,Home Win,16.0,28.6,55.4,Home Win,31.5,27.2,41.2,Home Win,15.6,24.5,59.9
+205,21,2027-01-16 15:00:00,Hull City AFC,Arsenal FC,Away Win,49.4,22.3,28.3,Home Win,35.0,21.0,44.0,Home Win,39.1,18.4,42.5
+206,21,2027-01-16 15:00:00,Newcastle United FC,Fulham FC,Home Win,33.3,29.8,36.8,Draw,33.3,34.6,32.1,Home Win,34.9,25.7,39.4
+207,21,2027-01-16 17:30:00,Aston Villa FC,Manchester United FC,Draw,23.0,43.9,33.1,Home Win,35.4,25.5,39.1,Draw,27.7,39.1,33.2
+208,21,2027-01-17 14:00:00,AFC Bournemouth,Ipswich Town FC,Home Win,16.4,38.8,44.8,Home Win,34.2,27.7,38.1,Home Win,22.1,33.2,44.7
+209,21,2027-01-17 16:30:00,Tottenham Hotspur FC,Leeds United FC,Home Win,15.5,21.1,63.5,Home Win,28.4,19.8,51.7,Home Win,19.2,4.6,76.2
+210,21,2027-01-18 20:00:00,Brentford FC,Brighton & Hove Albion FC,Away Win,39.4,23.0,37.6,Home Win,27.9,17.7,54.4,Home Win,29.2,16.4,54.3
+211,22,2027-01-23 15:00:00,Ipswich Town FC,Hull City AFC,Home Win,29.4,22.8,47.8,Home Win,27.9,23.3,48.8,Home Win,22.4,16.4,61.2
+212,22,2027-01-23 15:00:00,Fulham FC,Aston Villa FC,Home Win,28.1,24.8,47.1,Home Win,29.4,27.1,43.5,Home Win,25.2,18.7,56.0
+213,22,2027-01-23 17:30:00,Arsenal FC,Newcastle United FC,Home Win,15.1,27.7,57.2,Home Win,35.7,23.1,41.2,Home Win,11.2,24.3,64.5
+214,22,2027-01-23 20:00:00,Brighton & Hove Albion FC,Manchester City FC,Home Win,25.8,33.7,40.5,Home Win,26.4,23.9,49.7,Home Win,29.7,29.0,41.2
+215,22,2027-01-24 14:00:00,Everton FC,Brentford FC,Away Win,37.5,27.1,35.4,Home Win,25.2,28.3,46.5,Home Win,33.2,19.5,47.2
+216,22,2027-01-24 14:00:00,Sunderland AFC,Coventry City FC,Home Win,27.8,21.2,51.1,Home Win,27.1,20.5,52.4,Home Win,28.0,4.6,67.5
+217,22,2027-01-24 14:00:00,Nottingham Forest FC,AFC Bournemouth,Away Win,40.2,30.9,28.8,Away Win,42.6,28.1,29.4,Away Win,35.7,31.4,32.9
+218,22,2027-01-24 14:00:00,Crystal Palace FC,Tottenham Hotspur FC,Away Win,47.2,26.8,26.0,Home Win,33.6,29.5,36.9,Away Win,35.3,32.3,32.3
+219,22,2027-01-24 16:30:00,Manchester United FC,Liverpool FC,Away Win,39.1,32.7,28.2,Away Win,40.0,28.8,31.2,Draw,30.3,43.6,26.0
+220,22,2027-01-25 20:00:00,Leeds United FC,Chelsea FC,Home Win,30.2,31.3,38.5,Home Win,23.5,26.1,50.4,Away Win,40.9,28.8,30.3
+221,23,2027-01-30 12:30:00,Liverpool FC,Everton FC,Home Win,17.8,24.8,57.5,Home Win,30.1,27.3,42.6,Home Win,18.9,16.9,64.2
+222,23,2027-01-30 15:00:00,Newcastle United FC,Brighton & Hove Albion FC,Away Win,41.3,26.0,32.8,Home Win,21.9,26.9,51.2,Away Win,42.5,27.8,29.7
+223,23,2027-01-30 15:00:00,Aston Villa FC,Ipswich Town FC,Home Win,22.7,30.3,47.0,Home Win,29.6,26.3,44.1,Home Win,28.7,29.3,42.0
+224,23,2027-01-30 17:30:00,Chelsea FC,Nottingham Forest FC,Home Win,21.6,29.5,48.8,Home Win,26.8,27.8,45.4,Home Win,26.6,13.0,60.4
+225,23,2027-01-31 14:00:00,Tottenham Hotspur FC,Sunderland AFC,Home Win,12.9,29.3,57.8,Home Win,29.6,21.6,48.9,Home Win,17.2,19.6,63.3
+226,23,2027-01-31 14:00:00,Hull City AFC,Crystal Palace FC,Draw,20.2,43.1,36.6,Home Win,35.4,24.3,40.4,Home Win,23.2,33.4,43.4
+227,23,2027-01-31 14:00:00,Coventry City FC,Leeds United FC,Away Win,42.2,28.7,29.1,Home Win,23.8,29.6,46.6,Draw,26.6,38.6,34.7
+228,23,2027-01-31 14:00:00,AFC Bournemouth,Fulham FC,Draw,19.3,41.0,39.7,Home Win,34.4,28.0,37.6,Home Win,27.7,35.7,36.6
+229,23,2027-01-31 16:30:00,Manchester City FC,Arsenal FC,Home Win,28.3,31.3,40.4,Home Win,37.6,24.3,38.0,Home Win,22.3,26.8,50.9
+230,23,2027-02-01 20:00:00,Brentford FC,Manchester United FC,Draw,19.8,45.4,34.9,Home Win,37.2,24.7,38.1,Home Win,21.7,29.1,49.2
+231,24,2027-02-06 15:00:00,Arsenal FC,Liverpool FC,Home Win,27.1,31.6,41.3,Home Win,23.3,25.0,51.7,Home Win,37.3,15.8,47.0
+232,24,2027-02-06 15:00:00,Brighton & Hove Albion FC,Hull City AFC,Home Win,11.1,28.9,60.1,Home Win,33.0,17.5,49.5,Home Win,16.4,10.1,73.5
+233,24,2027-02-06 15:00:00,Sunderland AFC,Aston Villa FC,Home Win,35.2,26.4,38.4,Home Win,30.1,22.3,47.6,Home Win,28.1,29.5,42.4
+234,24,2027-02-06 15:00:00,Crystal Palace FC,Coventry City FC,Home Win,32.6,33.3,34.0,Home Win,31.0,29.4,39.6,Home Win,27.4,24.5,48.1
+235,24,2027-02-06 15:00:00,Ipswich Town FC,Tottenham Hotspur FC,Away Win,45.4,24.2,30.4,Home Win,34.0,21.4,44.6,Home Win,34.5,27.1,38.3
+236,24,2027-02-06 15:00:00,Everton FC,Newcastle United FC,Home Win,28.2,22.8,49.0,Home Win,30.4,23.9,45.7,Home Win,19.8,11.1,69.0
+237,24,2027-02-06 15:00:00,Fulham FC,Manchester City FC,Away Win,40.9,25.7,33.4,Home Win,21.0,25.4,53.6,Away Win,42.2,22.5,35.3
+238,24,2027-02-06 15:00:00,Leeds United FC,AFC Bournemouth,Home Win,29.7,27.8,42.4,Home Win,30.1,24.6,45.3,Home Win,31.2,23.1,45.7
+239,24,2027-02-06 15:00:00,Manchester United FC,Chelsea FC,Away Win,39.5,34.5,26.1,Home Win,23.1,33.5,43.4,Home Win,36.7,22.4,40.9
+240,24,2027-02-06 15:00:00,Nottingham Forest FC,Brentford FC,Away Win,39.2,33.2,27.6,Draw,25.2,38.5,36.3,Away Win,46.1,19.4,34.4
+241,25,2027-02-10 20:00:00,Everton FC,Leeds United FC,Home Win,34.2,26.3,39.5,Home Win,26.0,23.5,50.5,Home Win,23.4,16.2,60.5
+242,25,2027-02-10 20:00:00,Coventry City FC,Liverpool FC,Away Win,48.8,24.0,27.3,Home Win,24.3,26.4,49.4,Away Win,37.8,27.8,34.4
+243,25,2027-02-10 20:00:00,Hull City AFC,Sunderland AFC,Draw,27.4,40.5,32.1,Home Win,35.0,25.1,39.8,Draw,20.3,41.8,37.8
+244,25,2027-02-10 20:00:00,Aston Villa FC,AFC Bournemouth,Away Win,37.6,34.6,27.7,Home Win,30.1,33.8,36.1,Away Win,40.0,36.9,23.1
+245,25,2027-02-10 20:00:00,Crystal Palace FC,Brentford FC,Away Win,41.3,30.8,27.9,Draw,34.1,38.6,27.3,Draw,31.7,47.8,20.5
+246,25,2027-02-10 20:00:00,Newcastle United FC,Chelsea FC,Home Win,33.5,29.9,36.6,Home Win,27.1,32.9,40.0,Away Win,40.2,36.0,23.8
+247,25,2027-02-10 20:00:00,Fulham FC,Nottingham Forest FC,Home Win,24.8,25.3,49.9,Away Win,38.6,26.5,34.8,Home Win,30.3,19.3,50.4
+248,25,2027-02-10 20:00:00,Tottenham Hotspur FC,Manchester City FC,Away Win,37.8,30.0,32.2,Home Win,27.4,21.9,50.7,Home Win,34.5,16.3,49.2
+249,25,2027-02-10 20:00:00,Manchester United FC,Brighton & Hove Albion FC,Home Win,38.1,20.7,41.2,Home Win,26.1,31.5,42.4,Home Win,34.5,25.3,40.3
+250,25,2027-02-10 20:00:00,Ipswich Town FC,Arsenal FC,Away Win,50.1,21.2,28.7,Home Win,31.0,19.1,49.9,Away Win,49.5,14.0,36.5
+251,26,2027-02-20 15:00:00,Manchester City FC,Newcastle United FC,Home Win,14.3,21.4,64.3,Home Win,32.5,25.5,42.0,Home Win,28.0,17.8,54.2
+252,26,2027-02-20 15:00:00,AFC Bournemouth,Crystal Palace FC,Home Win,18.2,34.1,47.7,Home Win,36.8,25.6,37.6,Home Win,11.2,38.6,50.2
+253,26,2027-02-20 15:00:00,Brentford FC,Coventry City FC,Home Win,22.3,26.4,51.3,Home Win,30.8,27.1,42.1,Home Win,24.5,14.0,61.5
+254,26,2027-02-20 15:00:00,Chelsea FC,Ipswich Town FC,Home Win,18.2,25.2,56.6,Home Win,30.1,29.5,40.4,Home Win,26.7,21.8,51.4
+255,26,2027-02-20 15:00:00,Liverpool FC,Hull City AFC,Home Win,10.9,18.6,70.4,Home Win,33.6,24.1,42.3,Home Win,14.9,21.0,64.1
+256,26,2027-02-20 15:00:00,Arsenal FC,Fulham FC,Home Win,15.4,35.2,49.4,Home Win,32.1,31.8,36.1,Home Win,20.8,35.9,43.3
+257,26,2027-02-20 15:00:00,Nottingham Forest FC,Manchester United FC,Home Win,32.3,33.0,34.7,Home Win,29.7,28.2,42.1,Draw,29.2,41.5,29.3
+258,26,2027-02-20 15:00:00,Brighton & Hove Albion FC,Tottenham Hotspur FC,Draw,23.2,43.4,33.4,Home Win,31.6,30.2,38.2,Home Win,28.8,34.9,36.3
+259,26,2027-02-20 15:00:00,Sunderland AFC,Everton FC,Home Win,34.3,30.6,35.0,Home Win,24.8,25.1,50.1,Away Win,39.7,24.0,36.3
+260,26,2027-02-20 15:00:00,Leeds United FC,Aston Villa FC,Home Win,25.7,24.9,49.4,Home Win,28.4,21.9,49.7,Home Win,21.6,10.3,68.1
+261,27,2027-02-27 15:00:00,Crystal Palace FC,Sunderland AFC,Away Win,37.0,29.0,34.0,Home Win,30.0,34.8,35.1,Home Win,29.1,34.6,36.3
+262,27,2027-02-27 15:00:00,Manchester United FC,Arsenal FC,Away Win,46.7,25.1,28.2,Home Win,23.6,33.6,42.8,Away Win,43.9,30.8,25.4
+263,27,2027-02-27 15:00:00,Ipswich Town FC,Brighton & Hove Albion FC,Away Win,43.8,21.2,35.0,Home Win,23.3,22.8,53.8,Away Win,49.9,14.3,35.8
+264,27,2027-02-27 15:00:00,Coventry City FC,AFC Bournemouth,Away Win,45.5,26.1,28.4,Home Win,31.0,26.5,42.5,Draw,36.1,36.7,27.2
+265,27,2027-02-27 15:00:00,Everton FC,Nottingham Forest FC,Home Win,22.7,34.0,43.3,Home Win,34.3,25.8,39.9,Home Win,24.3,19.0,56.7
+266,27,2027-02-27 15:00:00,Fulham FC,Leeds United FC,Home Win,32.9,26.2,40.9,Home Win,28.2,23.7,48.1,Home Win,32.6,18.6,48.7
+267,27,2027-02-27 15:00:00,Aston Villa FC,Chelsea FC,Home Win,31.0,30.5,38.5,Home Win,25.1,28.8,46.1,Home Win,35.2,29.5,35.4
+268,27,2027-02-27 15:00:00,Tottenham Hotspur FC,Liverpool FC,Away Win,39.1,33.3,27.6,Home Win,25.4,29.9,44.7,Away Win,45.9,18.5,35.6
+269,27,2027-02-27 15:00:00,Newcastle United FC,Brentford FC,Away Win,37.7,33.1,29.2,Draw,25.4,38.1,36.5,Draw,35.0,36.6,28.4
+270,27,2027-02-27 15:00:00,Hull City AFC,Manchester City FC,Away Win,45.6,25.2,29.3,Home Win,30.7,22.0,47.3,Away Win,39.9,29.0,31.1
+271,28,2027-03-03 20:00:00,Nottingham Forest FC,Newcastle United FC,Home Win,32.2,29.7,38.1,Home Win,20.0,30.0,50.0,Home Win,34.2,10.1,55.7
+272,28,2027-03-03 20:00:00,AFC Bournemouth,Tottenham Hotspur FC,Home Win,25.7,30.2,44.1,Home Win,32.1,19.6,48.4,Home Win,27.5,19.0,53.5
+273,28,2027-03-03 20:00:00,Manchester City FC,Everton FC,Home Win,13.8,19.9,66.3,Home Win,38.3,17.5,44.2,Home Win,15.4,17.7,66.9
+274,28,2027-03-03 20:00:00,Arsenal FC,Crystal Palace FC,Home Win,9.9,21.3,68.8,Home Win,35.6,20.3,44.2,Home Win,8.9,16.8,74.3
+275,28,2027-03-03 20:00:00,Leeds United FC,Hull City AFC,Home Win,20.3,18.3,61.3,Home Win,28.7,21.6,49.7,Home Win,30.9,8.8,60.3
+276,28,2027-03-03 20:00:00,Sunderland AFC,Manchester United FC,Home Win,28.2,30.4,41.5,Home Win,33.3,30.8,35.9,Draw,21.6,50.2,28.2
+277,28,2027-03-03 20:00:00,Liverpool FC,Aston Villa FC,Home Win,18.6,30.6,50.8,Home Win,31.3,32.5,36.2,Home Win,25.5,22.7,51.8
+278,28,2027-03-03 20:00:00,Brighton & Hove Albion FC,Fulham FC,Draw,24.4,38.8,36.8,Draw,29.7,42.8,27.5,Away Win,35.6,29.2,35.2
+279,28,2027-03-03 20:00:00,Brentford FC,Ipswich Town FC,Home Win,15.8,33.5,50.7,Home Win,32.3,29.9,37.8,Home Win,22.3,34.8,42.9
+280,28,2027-03-03 20:00:00,Chelsea FC,Coventry City FC,Home Win,19.9,19.8,60.3,Home Win,34.2,25.6,40.2,Home Win,21.9,18.8,59.3
+281,29,2027-03-13 15:00:00,Leeds United FC,Brighton & Hove Albion FC,Away Win,41.9,22.9,35.2,Home Win,27.5,21.2,51.3,Home Win,34.7,27.4,37.9
+282,29,2027-03-13 15:00:00,Tottenham Hotspur FC,Nottingham Forest FC,Home Win,13.3,21.9,64.8,Home Win,33.8,20.5,45.8,Home Win,26.6,12.2,61.1
+283,29,2027-03-13 15:00:00,Crystal Palace FC,Fulham FC,Away Win,42.8,28.1,29.2,Away Win,39.5,33.2,27.3,Draw,34.1,48.5,17.4
+284,29,2027-03-13 15:00:00,Liverpool FC,Ipswich Town FC,Home Win,15.6,29.2,55.2,Home Win,30.8,28.6,40.6,Home Win,20.7,23.4,55.8
+285,29,2027-03-13 15:00:00,Coventry City FC,Manchester City FC,Away Win,46.0,25.7,28.3,Home Win,23.7,22.1,54.2,Away Win,41.0,18.8,40.1
+286,29,2027-03-13 15:00:00,AFC Bournemouth,Newcastle United FC,Home Win,18.6,31.2,50.2,Home Win,38.3,22.0,39.7,Home Win,16.3,31.7,52.0
+287,29,2027-03-13 15:00:00,Chelsea FC,Arsenal FC,Away Win,39.8,24.7,35.5,Home Win,28.2,25.1,46.7,Away Win,37.4,25.7,37.0
+288,29,2027-03-13 15:00:00,Aston Villa FC,Hull City AFC,Home Win,17.1,20.9,62.0,Home Win,28.0,19.7,52.4,Home Win,19.2,0.0,80.8
+289,29,2027-03-13 15:00:00,Manchester United FC,Everton FC,Home Win,31.8,33.3,34.9,Home Win,32.3,31.3,36.4,Home Win,26.9,25.0,48.1
+290,29,2027-03-13 15:00:00,Sunderland AFC,Brentford FC,Away Win,38.9,31.0,30.1,Home Win,25.8,34.7,39.6,Draw,29.3,35.7,35.0
+291,30,2027-03-20 15:00:00,Brentford FC,AFC Bournemouth,Home Win,27.0,26.8,46.3,Home Win,32.0,22.1,45.8,Home Win,17.5,18.6,63.9
+292,30,2027-03-20 15:00:00,Brighton & Hove Albion FC,Coventry City FC,Home Win,14.0,31.6,54.5,Home Win,29.3,24.1,46.6,Home Win,18.2,20.5,61.3
+293,30,2027-03-20 15:00:00,Manchester City FC,Manchester United FC,Home Win,20.6,29.7,49.6,Home Win,28.8,25.5,45.8,Home Win,21.3,16.2,62.5
+294,30,2027-03-20 15:00:00,Ipswich Town FC,Crystal Palace FC,Home Win,22.4,37.4,40.3,Home Win,29.1,23.6,47.3,Home Win,28.1,10.5,61.4
+295,30,2027-03-20 15:00:00,Arsenal FC,Sunderland AFC,Home Win,12.0,22.7,65.2,Home Win,35.5,22.1,42.3,Home Win,13.2,24.8,62.1
+296,30,2027-03-20 15:00:00,Fulham FC,Liverpool FC,Away Win,41.9,30.9,27.2,Home Win,25.0,31.4,43.7,Draw,37.7,40.1,22.2
+297,30,2027-03-20 15:00:00,Hull City AFC,Chelsea FC,Home Win,34.6,28.7,36.8,Home Win,28.9,28.4,42.8,Draw,35.5,37.6,26.9
+298,30,2027-03-20 15:00:00,Nottingham Forest FC,Aston Villa FC,Home Win,32.5,31.3,36.2,Home Win,24.6,33.8,41.6,Home Win,38.4,16.5,45.1
+299,30,2027-03-20 15:00:00,Everton FC,Tottenham Hotspur FC,Home Win,31.4,25.9,42.7,Home Win,31.8,19.5,48.7,Home Win,30.3,26.0,43.8
+300,30,2027-03-20 15:00:00,Newcastle United FC,Leeds United FC,Draw,33.7,33.8,32.4,Home Win,25.2,33.0,41.7,Home Win,35.0,27.8,37.2
+301,31,2027-04-10 14:00:00,Sunderland AFC,Ipswich Town FC,Home Win,23.1,22.0,54.9,Home Win,27.4,20.1,52.5,Home Win,30.3,9.8,60.0
+302,31,2027-04-10 14:00:00,Leeds United FC,Nottingham Forest FC,Home Win,18.5,36.2,45.3,Home Win,35.3,24.8,39.9,Home Win,14.6,30.2,55.2
+303,31,2027-04-10 14:00:00,Manchester United FC,Hull City AFC,Home Win,20.6,22.9,56.6,Home Win,33.5,27.3,39.2,Home Win,16.1,23.9,60.0
+304,31,2027-04-10 14:00:00,Chelsea FC,Fulham FC,Home Win,22.2,22.7,55.1,Home Win,23.6,27.9,48.5,Home Win,40.9,11.9,47.2
+305,31,2027-04-10 14:00:00,Liverpool FC,Newcastle United FC,Home Win,18.0,31.3,50.7,Home Win,32.8,31.1,36.1,Home Win,23.8,29.9,46.3
+306,31,2027-04-10 14:00:00,Coventry City FC,Arsenal FC,Away Win,49.7,21.0,29.3,Home Win,28.1,18.1,53.8,Away Win,44.8,16.9,38.2
+307,31,2027-04-10 14:00:00,AFC Bournemouth,Manchester City FC,Home Win,31.5,29.5,39.0,Home Win,29.2,22.7,48.1,Home Win,29.6,27.4,43.0
+308,31,2027-04-10 14:00:00,Crystal Palace FC,Everton FC,Away Win,37.9,32.9,29.1,Draw,33.6,36.5,30.0,Draw,32.8,41.5,25.8
+309,31,2027-04-10 14:00:00,Tottenham Hotspur FC,Brentford FC,Home Win,23.3,24.6,52.1,Home Win,27.5,20.8,51.7,Home Win,29.0,5.7,65.3
+310,31,2027-04-10 14:00:00,Aston Villa FC,Brighton & Hove Albion FC,Away Win,40.3,24.8,34.9,Home Win,21.6,24.4,53.9,Away Win,42.0,22.3,35.7
+311,32,2027-04-17 14:00:00,Brighton & Hove Albion FC,Chelsea FC,Draw,21.5,39.5,39.0,Home Win,27.1,22.1,50.9,Home Win,28.5,22.4,49.0
+312,32,2027-04-17 14:00:00,Fulham FC,Sunderland AFC,Home Win,21.1,28.8,50.2,Home Win,29.1,21.6,49.2,Home Win,25.6,17.7,56.6
+313,32,2027-04-17 14:00:00,Brentford FC,Leeds United FC,Home Win,25.3,23.4,51.3,Home Win,27.0,21.9,51.1,Home Win,27.6,9.0,63.4
+314,32,2027-04-17 14:00:00,Nottingham Forest FC,Liverpool FC,Away Win,46.0,25.5,28.5,Away Win,36.7,29.8,33.5,Away Win,34.3,33.7,32.0
+315,32,2027-04-17 14:00:00,Hull City AFC,Coventry City FC,Home Win,30.1,32.4,37.5,Home Win,30.4,24.8,44.8,Home Win,32.6,18.6,48.8
+316,32,2027-04-17 14:00:00,Arsenal FC,Aston Villa FC,Home Win,13.2,25.5,61.3,Home Win,33.8,25.0,41.2,Home Win,16.8,15.5,67.7
+317,32,2027-04-17 14:00:00,Ipswich Town FC,Manchester United FC,Home Win,32.7,29.6,37.7,Home Win,31.8,31.9,36.3,Draw,32.4,48.1,19.5
+318,32,2027-04-17 14:00:00,Manchester City FC,Crystal Palace FC,Home Win,10.2,21.3,68.5,Home Win,35.0,20.6,44.3,Home Win,10.2,20.7,69.0
+319,32,2027-04-17 14:00:00,Newcastle United FC,Tottenham Hotspur FC,Away Win,35.7,30.3,34.0,Home Win,33.1,28.7,38.2,Home Win,30.1,30.3,39.5
+320,32,2027-04-17 14:00:00,Everton FC,AFC Bournemouth,Home Win,36.0,27.1,36.9,Home Win,32.9,23.8,43.2,Home Win,24.8,35.3,39.9
+321,33,2027-04-24 14:00:00,Chelsea FC,Manchester City FC,Away Win,36.9,27.2,35.8,Home Win,25.4,19.1,55.5,Home Win,29.4,15.0,55.6
+322,33,2027-04-24 14:00:00,AFC Bournemouth,Arsenal FC,Away Win,41.7,26.8,31.5,Home Win,20.2,20.7,59.0,Away Win,41.8,17.2,40.9
+323,33,2027-04-24 14:00:00,Tottenham Hotspur FC,Hull City AFC,Home Win,13.7,15.2,71.0,Home Win,33.9,16.7,49.4,Home Win,10.8,10.2,79.0
+324,33,2027-04-24 14:00:00,Manchester United FC,Crystal Palace FC,Home Win,24.5,22.3,53.2,Home Win,25.5,33.4,41.1,Home Win,24.7,15.6,59.7
+325,33,2027-04-24 14:00:00,Everton FC,Brighton & Hove Albion FC,Away Win,42.2,22.9,34.9,Home Win,27.5,21.1,51.4,Home Win,33.0,16.3,50.7
+326,33,2027-04-24 14:00:00,Nottingham Forest FC,Sunderland AFC,Home Win,30.1,26.2,43.6,Draw,23.3,42.4,34.3,Home Win,38.3,20.4,41.3
+327,33,2027-04-24 14:00:00,Newcastle United FC,Ipswich Town FC,Home Win,24.3,28.9,46.7,Home Win,26.2,27.7,46.1,Home Win,36.3,19.5,44.2
+328,33,2027-04-24 14:00:00,Aston Villa FC,Coventry City FC,Home Win,22.3,29.6,48.1,Home Win,27.3,24.7,48.0,Home Win,35.3,13.4,51.3
+329,33,2027-04-24 14:00:00,Brentford FC,Fulham FC,Draw,22.1,40.8,37.2,Home Win,31.0,29.9,39.2,Home Win,24.0,30.5,45.5
+330,33,2027-04-24 14:00:00,Leeds United FC,Liverpool FC,Away Win,37.2,29.9,32.9,Home Win,25.7,32.1,42.2,Away Win,42.6,38.1,19.3
+331,34,2027-05-01 14:00:00,Sunderland AFC,Newcastle United FC,Home Win,36.4,23.8,39.8,Home Win,29.6,22.9,47.5,Home Win,26.8,16.5,56.7
+332,34,2027-05-01 14:00:00,Brighton & Hove Albion FC,Nottingham Forest FC,Home Win,13.0,28.6,58.5,Home Win,31.2,24.1,44.7,Home Win,17.0,25.1,57.9
+333,34,2027-05-01 14:00:00,Coventry City FC,Manchester United FC,Home Win,27.9,35.3,36.8,Home Win,31.5,29.8,38.7,Draw,33.5,38.9,27.6
+334,34,2027-05-01 14:00:00,Hull City AFC,AFC Bournemouth,Away Win,36.4,30.3,33.3,Home Win,37.0,24.3,38.7,Draw,34.6,35.2,30.2
+335,34,2027-05-01 14:00:00,Manchester City FC,Brentford FC,Home Win,16.0,17.7,66.3,Home Win,32.2,19.3,48.5,Home Win,16.5,10.9,72.6
+336,34,2027-05-01 14:00:00,Fulham FC,Everton FC,Home Win,23.0,27.1,49.9,Home Win,28.6,20.4,51.0,Home Win,33.9,7.0,59.1
+337,34,2027-05-01 14:00:00,Liverpool FC,Chelsea FC,Home Win,20.0,37.5,42.5,Home Win,29.7,27.1,43.2,Home Win,22.4,27.9,49.7
+338,34,2027-05-01 14:00:00,Arsenal FC,Tottenham Hotspur FC,Home Win,21.1,27.9,51.0,Home Win,24.8,22.6,52.5,Home Win,30.8,14.0,55.3
+339,34,2027-05-01 14:00:00,Crystal Palace FC,Aston Villa FC,Away Win,37.2,29.1,33.6,Home Win,33.8,28.4,37.8,Home Win,28.3,35.2,36.5
+340,34,2027-05-01 14:00:00,Ipswich Town FC,Leeds United FC,Away Win,36.3,32.9,30.8,Home Win,29.7,31.8,38.5,Draw,29.4,35.8,34.9
+341,35,2027-05-08 14:00:00,Manchester City FC,Liverpool FC,Home Win,27.7,24.4,47.9,Home Win,28.7,26.7,44.6,Home Win,29.5,17.5,53.0
+342,35,2027-05-08 14:00:00,Leeds United FC,Arsenal FC,Away Win,41.0,26.2,32.9,Home Win,25.2,19.8,55.0,Away Win,40.5,24.2,35.3
+343,35,2027-05-08 14:00:00,Fulham FC,Ipswich Town FC,Home Win,20.9,20.9,58.2,Home Win,31.1,22.3,46.5,Home Win,30.3,12.2,57.5
+344,35,2027-05-08 14:00:00,Nottingham Forest FC,Crystal Palace FC,Home Win,24.1,34.4,41.5,Home Win,23.5,33.2,43.3,Home Win,34.8,24.3,40.9
+345,35,2027-05-08 14:00:00,Brentford FC,Aston Villa FC,Home Win,24.8,26.4,48.7,Home Win,28.4,22.5,49.1,Home Win,21.1,15.7,63.2
+346,35,2027-05-08 14:00:00,Newcastle United FC,Coventry City FC,Home Win,21.7,25.3,53.0,Home Win,28.7,25.5,45.8,Home Win,29.9,20.8,49.3
+347,35,2027-05-08 14:00:00,Brighton & Hove Albion FC,Sunderland AFC,Home Win,16.7,34.2,49.1,Home Win,23.2,32.0,44.8,Home Win,26.3,24.6,49.2
+348,35,2027-05-08 14:00:00,Tottenham Hotspur FC,Chelsea FC,Home Win,24.6,28.1,47.3,Home Win,28.9,20.5,50.6,Home Win,27.8,17.3,54.9
+349,35,2027-05-08 14:00:00,Everton FC,Hull City AFC,Home Win,25.2,17.7,57.1,Home Win,26.9,25.9,47.2,Home Win,28.3,5.2,66.5
+350,35,2027-05-08 14:00:00,AFC Bournemouth,Manchester United FC,Draw,19.7,45.0,35.3,Away Win,42.1,20.8,37.1,Home Win,20.8,36.7,42.5
+351,36,2027-05-15 14:00:00,Hull City AFC,Fulham FC,Home Win,33.1,33.4,33.5,Away Win,42.2,23.4,34.3,Draw,28.3,39.8,31.9
+352,36,2027-05-15 14:00:00,Manchester United FC,Leeds United FC,Home Win,31.1,32.5,36.4,Home Win,31.4,32.7,35.9,Home Win,27.0,27.8,45.2
+353,36,2027-05-15 14:00:00,Crystal Palace FC,Brighton & Hove Albion FC,Away Win,44.5,22.4,33.1,Home Win,20.8,29.1,50.1,Away Win,47.9,19.7,32.4
+354,36,2027-05-15 14:00:00,Aston Villa FC,Newcastle United FC,Home Win,24.2,27.3,48.5,Home Win,29.7,20.9,49.4,Home Win,28.1,10.2,61.7
+355,36,2027-05-15 14:00:00,Chelsea FC,Everton FC,Home Win,24.7,17.4,57.9,Home Win,26.0,21.2,52.8,Home Win,35.5,5.7,58.8
+356,36,2027-05-15 14:00:00,Coventry City FC,Tottenham Hotspur FC,Away Win,45.5,24.4,30.1,Home Win,32.4,20.5,47.1,Away Win,38.3,23.5,38.2
+357,36,2027-05-15 14:00:00,Sunderland AFC,AFC Bournemouth,Away Win,39.6,28.2,32.2,Home Win,33.8,26.4,39.8,Away Win,38.7,37.2,24.1
+358,36,2027-05-15 14:00:00,Liverpool FC,Brentford FC,Home Win,21.8,23.8,54.3,Home Win,27.3,25.6,47.1,Home Win,26.6,5.7,67.7
+359,36,2027-05-15 14:00:00,Ipswich Town FC,Manchester City FC,Away Win,48.5,23.9,27.6,Home Win,23.4,21.7,55.0,Away Win,40.9,24.2,34.9
+360,36,2027-05-15 14:00:00,Arsenal FC,Nottingham Forest FC,Home Win,13.0,23.9,63.1,Home Win,36.5,23.4,40.1,Home Win,16.0,18.3,65.7
+361,37,2027-05-23 14:00:00,Brentford FC,Hull City AFC,Home Win,19.9,19.8,60.3,Home Win,30.9,24.2,44.9,Home Win,25.0,14.9,60.0
+362,37,2027-05-23 14:00:00,Newcastle United FC,Crystal Palace FC,Home Win,18.4,39.5,42.1,Home Win,31.6,24.0,44.5,Home Win,23.2,29.6,47.2
+363,37,2027-05-23 14:00:00,Tottenham Hotspur FC,Manchester United FC,Home Win,17.8,38.1,44.1,Home Win,36.6,21.7,41.8,Home Win,16.8,30.5,52.7
+364,37,2027-05-23 14:00:00,Leeds United FC,Sunderland AFC,Draw,17.2,44.1,38.6,Home Win,31.2,26.8,41.9,Home Win,23.0,30.1,47.0
+365,37,2027-05-23 14:00:00,Brighton & Hove Albion FC,Liverpool FC,Home Win,29.7,33.7,36.6,Home Win,29.2,27.0,43.9,Away Win,41.1,27.4,31.5
+366,37,2027-05-23 14:00:00,Nottingham Forest FC,Ipswich Town FC,Home Win,28.7,30.3,40.9,Draw,20.8,43.5,35.7,Away Win,38.4,26.5,35.1
+367,37,2027-05-23 14:00:00,AFC Bournemouth,Chelsea FC,Home Win,28.4,31.3,40.3,Home Win,32.4,21.8,45.8,Home Win,33.2,27.6,39.2
+368,37,2027-05-23 14:00:00,Fulham FC,Coventry City FC,Home Win,15.4,17.2,67.3,Home Win,29.1,19.9,51.1,Home Win,29.0,9.8,61.2
+369,37,2027-05-23 14:00:00,Everton FC,Arsenal FC,Away Win,46.5,22.3,31.2,Home Win,25.6,18.0,56.4,Away Win,42.2,21.0,36.8
+370,37,2027-05-23 14:00:00,Manchester City FC,Aston Villa FC,Home Win,13.6,21.6,64.8,Home Win,34.8,24.4,40.8,Home Win,27.3,18.7,54.0
+371,38,2027-05-30 15:00:00,Ipswich Town FC,Everton FC,Draw,32.8,35.4,31.8,Home Win,26.9,31.7,41.4,Away Win,41.6,34.0,24.4
+372,38,2027-05-30 15:00:00,Arsenal FC,Brighton & Hove Albion FC,Home Win,25.3,28.9,45.8,Home Win,24.7,20.1,55.2,Home Win,31.6,10.4,58.0
+373,38,2027-05-30 15:00:00,Liverpool FC,AFC Bournemouth,Home Win,26.9,21.1,52.0,Home Win,28.9,25.7,45.4,Home Win,24.5,14.8,60.7
+374,38,2027-05-30 15:00:00,Coventry City FC,Nottingham Forest FC,Home Win,28.7,28.8,42.5,Home Win,35.8,27.6,36.7,Home Win,24.6,33.4,41.9
+375,38,2027-05-30 15:00:00,Aston Villa FC,Tottenham Hotspur FC,Home Win,34.2,30.6,35.3,Home Win,29.3,27.7,43.0,Away Win,34.1,32.9,33.0
+376,38,2027-05-30 15:00:00,Hull City AFC,Newcastle United FC,Home Win,30.2,28.6,41.2,Home Win,28.4,23.1,48.5,Home Win,30.7,29.3,40.0
+377,38,2027-05-30 15:00:00,Manchester United FC,Fulham FC,Home Win,32.9,28.1,38.9,Draw,31.9,38.7,29.4,Home Win,30.2,28.9,40.9
+378,38,2027-05-30 15:00:00,Sunderland AFC,Manchester City FC,Away Win,48.2,22.3,29.5,Home Win,20.5,20.9,58.6,Away Win,46.8,13.6,39.6
+379,38,2027-05-30 15:00:00,Chelsea FC,Brentford FC,Home Win,32.8,22.7,44.5,Home Win,23.8,20.7,55.5,Home Win,40.5,5.3,54.2
+380,38,2027-05-30 15:00:00,Crystal Palace FC,Leeds United FC,Away Win,37.9,29.6,32.5,Away Win,35.9,35.0,29.2,Draw,31.1,39.7,29.3

@@ -1,0 +1,381 @@
+Fixture ID,Pekan,Tanggal,Waktu (UTC),Tim Tuan Rumah,Tim Tamu,Stadion,Status,Skor,home_team_id,away_team_id,venue_id
+1,1,2026-08-21,19:00,Arsenal FC,Coventry City FC,Emirates Stadium,FINISHED,3 - 0,1,14,1
+2,1,2026-08-22,11:30,Hull City AFC,Manchester United FC,Kingston Communications Stadium,FINISHED,2 - 0,11,19,11
+3,1,2026-08-22,14:00,Ipswich Town FC,Sunderland AFC,Portman Road Stadium,FINISHED,2 - 1,16,18,16
+4,1,2026-08-22,14:00,Nottingham Forest FC,Leeds United FC,The City Ground,FINISHED,0 - 1,17,7,17
+5,1,2026-08-22,14:00,Everton FC,Crystal Palace FC,Goodison Park,FINISHED,2 - 0,9,20,9
+6,1,2026-08-22,16:30,Brentford FC,Tottenham Hotspur FC,Griffin Park,FINISHED,3 - 0,6,10,6
+7,1,2026-08-23,13:00,Manchester City FC,AFC Bournemouth,Etihad Stadium,FINISHED,2 - 1,3,5,3
+8,1,2026-08-23,13:00,Brighton & Hove Albion FC,Aston Villa FC,The American Express Community Stadium,FINISHED,4 - 0,2,12,2
+9,1,2026-08-23,15:30,Newcastle United FC,Liverpool FC,St. James' Park,FINISHED,2 - 2,13,4,13
+10,1,2026-08-24,19:00,Fulham FC,Chelsea FC,Craven Cottage,FINISHED,2 - 3,15,8,15
+11,2,2026-08-28,19:00,Crystal Palace FC,Manchester City FC,Selhurst Park,FINISHED,1 - 4,20,3,20
+12,2,2026-08-29,11:30,Liverpool FC,Nottingham Forest FC,Anfield,FINISHED,2 - 2,4,17,4
+13,2,2026-08-29,14:00,AFC Bournemouth,Everton FC,Vitality Stadium,FINISHED,1 - 1,5,9,5
+14,2,2026-08-29,14:00,Coventry City FC,Hull City AFC,Coventry Building Society Arena,FINISHED,0 - 1,14,11,14
+15,2,2026-08-29,16:30,Tottenham Hotspur FC,Newcastle United FC,Tottenham Hotspur Stadium,FINISHED,0 - 2,10,13,10
+16,2,2026-08-30,13:00,Sunderland AFC,Fulham FC,Stadium of Light,FINISHED,1 - 0,18,15,18
+17,2,2026-08-30,13:00,Chelsea FC,Brighton & Hove Albion FC,Stamford Bridge,FINISHED,4 - 3,8,2,8
+18,2,2026-08-30,13:00,Leeds United FC,Brentford FC,Elland Road,FINISHED,1 - 1,7,6,7
+19,2,2026-08-30,15:30,Manchester United FC,Ipswich Town FC,Old Trafford,FINISHED,5 - 2,19,16,19
+20,2,2026-08-31,19:00,Aston Villa FC,Arsenal FC,Villa Park,FINISHED,0 - 1,12,1,12
+21,3,2026-09-04,19:00,Ipswich Town FC,Liverpool FC,Portman Road Stadium,FINISHED,0 - 2,16,4,16
+22,3,2026-09-05,11:30,Newcastle United FC,AFC Bournemouth,St. James' Park,FINISHED,2 - 2,13,5,13
+23,3,2026-09-05,14:00,Nottingham Forest FC,Tottenham Hotspur FC,The City Ground,FINISHED,0 - 0,17,10,17
+24,3,2026-09-05,14:00,Manchester City FC,Coventry City FC,Etihad Stadium,FINISHED,1 - 0,3,14,3
+25,3,2026-09-05,14:00,Brighton & Hove Albion FC,Leeds United FC,The American Express Community Stadium,FINISHED,1 - 1,2,7,2
+26,3,2026-09-05,14:00,Brentford FC,Sunderland AFC,Griffin Park,FINISHED,1 - 1,6,18,6
+27,3,2026-09-05,14:00,Fulham FC,Crystal Palace FC,Craven Cottage,FINISHED,2 - 3,15,20,15
+28,3,2026-09-05,16:30,Hull City AFC,Aston Villa FC,Kingston Communications Stadium,FINISHED,0 - 0,11,12,11
+29,3,2026-09-06,13:00,Everton FC,Manchester United FC,Goodison Park,FINISHED,2 - 2,9,19,9
+30,3,2026-09-06,15:30,Arsenal FC,Chelsea FC,Emirates Stadium,FINISHED,2 - 1,1,8,1
+31,4,2026-09-12,14:00,Crystal Palace FC,Ipswich Town FC,Selhurst Park,FINISHED,2 - 3,20,16,20
+32,4,2026-09-12,14:00,Liverpool FC,Fulham FC,Anfield,FINISHED,0 - 0,4,15,4
+33,4,2026-09-12,14:00,Aston Villa FC,Nottingham Forest FC,Villa Park,FINISHED,1 - 2,12,17,12
+34,4,2026-09-12,14:00,AFC Bournemouth,Brentford FC,Vitality Stadium,FINISHED,2 - 2,5,6,5
+35,4,2026-09-12,14:00,Chelsea FC,Hull City AFC,Stamford Bridge,FINISHED,2 - 2,8,11,8
+36,4,2026-09-12,16:30,Tottenham Hotspur FC,Everton FC,Tottenham Hotspur Stadium,FINISHED,0 - 0,10,9,10
+37,4,2026-09-12,19:00,Sunderland AFC,Arsenal FC,Stadium of Light,FINISHED,0 - 2,18,1,18
+38,4,2026-09-13,13:00,Coventry City FC,Brighton & Hove Albion FC,Coventry Building Society Arena,FINISHED,0 - 5,14,2,14
+39,4,2026-09-13,15:30,Manchester United FC,Manchester City FC,Old Trafford,FINISHED,0 - 1,19,3,19
+40,4,2026-09-14,19:00,Leeds United FC,Newcastle United FC,Elland Road,FINISHED,4 - 1,7,13,7
+41,5,2026-09-18,19:00,Brentford FC,Chelsea FC,Griffin Park,FINISHED,3 - 0,6,8,6
+42,5,2026-09-19,11:30,Tottenham Hotspur FC,Aston Villa FC,Tottenham Hotspur Stadium,FINISHED,2 - 3,10,12,10
+43,5,2026-09-19,14:00,Everton FC,Ipswich Town FC,Goodison Park,FINISHED,1 - 0,9,16,9
+44,5,2026-09-19,14:00,Brighton & Hove Albion FC,Arsenal FC,The American Express Community Stadium,FINISHED,3 - 0,2,1,2
+45,5,2026-09-19,14:00,Newcastle United FC,Hull City AFC,St. James' Park,FINISHED,2 - 1,13,11,13
+46,5,2026-09-19,16:30,Nottingham Forest FC,Coventry City FC,The City Ground,FINISHED,0 - 1,17,14,17
+47,5,2026-09-20,13:00,AFC Bournemouth,Liverpool FC,Vitality Stadium,FINISHED,0 - 1,5,4,5
+48,5,2026-09-20,13:00,Leeds United FC,Crystal Palace FC,Elland Road,FINISHED,0 - 0,7,20,7
+49,5,2026-09-20,13:00,Manchester City FC,Sunderland AFC,Etihad Stadium,FINISHED,5 - 3,3,18,3
+50,5,2026-09-20,15:30,Fulham FC,Manchester United FC,Craven Cottage,FINISHED,1 - 1,15,19,15
+51,6,2026-10-10,11:30,Arsenal FC,Leeds United FC,Emirates Stadium,FINISHED,2 - 1,1,7,1
+52,6,2026-10-10,14:00,Sunderland AFC,Brighton & Hove Albion FC,Stadium of Light,FINISHED,0 - 2,18,2,18
+53,6,2026-10-10,14:00,Chelsea FC,AFC Bournemouth,Stamford Bridge,FINISHED,5 - 1,8,5,8
+54,6,2026-10-10,14:00,Ipswich Town FC,Fulham FC,Portman Road Stadium,FINISHED,2 - 1,16,15,16
+55,6,2026-10-10,14:00,Aston Villa FC,Brentford FC,Villa Park,FINISHED,2 - 2,12,6,12
+56,6,2026-10-10,16:30,Manchester United FC,Tottenham Hotspur FC,Old Trafford,FINISHED,1 - 1,19,10,19
+57,6,2026-10-11,13:00,Hull City AFC,Everton FC,Kingston Communications Stadium,FINISHED,2 - 2,11,9,11
+58,6,2026-10-11,13:00,Crystal Palace FC,Nottingham Forest FC,Selhurst Park,FINISHED,3 - 1,20,17,20
+59,6,2026-10-11,15:30,Liverpool FC,Manchester City FC,Anfield,FINISHED,0 - 3,4,3,4
+60,6,2026-10-12,19:00,Coventry City FC,Newcastle United FC,Coventry Building Society Arena,FINISHED,4 - 1,14,13,14
+61,7,2026-10-17,11:30,Everton FC,Chelsea FC,Goodison Park,FINISHED,0 - 2,9,8,9
+62,7,2026-10-17,14:00,Fulham FC,Hull City AFC,Craven Cottage,FINISHED,1 - 0,15,11,15
+63,7,2026-10-17,14:00,Manchester City FC,Ipswich Town FC,Etihad Stadium,FINISHED,3 - 2,3,16,3
+64,7,2026-10-17,14:00,Brentford FC,Liverpool FC,Griffin Park,FINISHED,1 - 2,6,4,6
+65,7,2026-10-17,16:30,Newcastle United FC,Aston Villa FC,St. James' Park,FINISHED,0 - 1,13,12,13
+66,7,2026-10-18,13:00,AFC Bournemouth,Sunderland AFC,Vitality Stadium,FINISHED,2 - 0,5,18,5
+67,7,2026-10-18,13:00,Leeds United FC,Manchester United FC,Elland Road,FINISHED,1 - 1,7,19,7
+68,7,2026-10-18,13:00,Brighton & Hove Albion FC,Crystal Palace FC,The American Express Community Stadium,FINISHED,5 - 0,2,20,2
+69,7,2026-10-18,15:30,Nottingham Forest FC,Arsenal FC,The City Ground,FINISHED,0 - 1,17,1,17
+70,7,2026-10-19,19:00,Tottenham Hotspur FC,Coventry City FC,Tottenham Hotspur Stadium,FINISHED,3 - 1,10,14,10
+71,8,2026-10-23,19:00,Ipswich Town FC,Nottingham Forest FC,Portman Road Stadium,FINISHED,1 - 1,16,17,16
+72,8,2026-10-24,11:30,Aston Villa FC,Manchester City FC,Villa Park,FINISHED,2 - 1,12,3,12
+73,8,2026-10-24,14:00,Arsenal FC,Everton FC,Emirates Stadium,FINISHED,2 - 0,1,9,1
+74,8,2026-10-24,14:00,Coventry City FC,Fulham FC,Coventry Building Society Arena,FINISHED,0 - 1,14,15,14
+75,8,2026-10-24,16:30,Chelsea FC,Tottenham Hotspur FC,Stamford Bridge,FINISHED,0 - 2,8,10,8
+76,8,2026-10-25,14:00,Liverpool FC,Brighton & Hove Albion FC,Anfield,FINISHED,2 - 0,4,2,4
+77,8,2026-10-25,14:00,Crystal Palace FC,Newcastle United FC,Selhurst Park,FINISHED,0 - 2,20,13,20
+78,8,2026-10-25,14:00,Manchester United FC,AFC Bournemouth,Old Trafford,FINISHED,0 - 3,19,5,19
+79,8,2026-10-25,14:00,Hull City AFC,Brentford FC,Kingston Communications Stadium,FINISHED,1 - 1,11,6,11
+80,8,2026-10-25,16:30,Sunderland AFC,Leeds United FC,Stadium of Light,FINISHED,0 - 0,18,7,18
+81,9,2026-10-31,12:30,Chelsea FC,Manchester United FC,Stamford Bridge,FINISHED,2 - 0,8,19,8
+82,9,2026-10-31,15:00,Manchester City FC,Brighton & Hove Albion FC,Etihad Stadium,FINISHED,0 - 1,3,2,3
+83,9,2026-10-31,15:00,AFC Bournemouth,Leeds United FC,Vitality Stadium,FINISHED,2 - 0,5,7,5
+84,9,2026-10-31,15:00,Coventry City FC,Sunderland AFC,Coventry Building Society Arena,FINISHED,3 - 1,14,18,14
+85,9,2026-10-31,15:00,Hull City AFC,Ipswich Town FC,Kingston Communications Stadium,FINISHED,2 - 2,11,16,11
+86,9,2026-10-31,15:00,Brentford FC,Nottingham Forest FC,Griffin Park,FINISHED,2 - 0,6,17,6
+87,9,2026-10-31,17:30,Tottenham Hotspur FC,Crystal Palace FC,Tottenham Hotspur Stadium,FINISHED,2 - 0,10,20,10
+88,9,2026-10-31,20:00,Aston Villa FC,Fulham FC,Villa Park,FINISHED,1 - 1,12,15,12
+89,9,2026-11-01,16:30,Liverpool FC,Arsenal FC,Anfield,FINISHED,0 - 1,4,1,4
+90,9,2026-11-02,20:00,Newcastle United FC,Everton FC,St. James' Park,FINISHED,0 - 1,13,9,13
+91,10,2026-11-06,20:00,Everton FC,Coventry City FC,Goodison Park,FINISHED,3 - 1,9,14,9
+92,10,2026-11-07,12:30,Leeds United FC,Tottenham Hotspur FC,Elland Road,FINISHED,1 - 0,7,10,7
+93,10,2026-11-07,15:00,Arsenal FC,Hull City AFC,Emirates Stadium,FINISHED,1 - 0,1,11,1
+94,10,2026-11-07,15:00,Fulham FC,Newcastle United FC,Craven Cottage,FINISHED,1 - 1,15,13,15
+95,10,2026-11-07,17:30,Nottingham Forest FC,Manchester City FC,The City Ground,FINISHED,3 - 1,17,3,17
+96,10,2026-11-08,14:00,Crystal Palace FC,Liverpool FC,Selhurst Park,FINISHED,1 - 3,20,4,20
+97,10,2026-11-08,14:00,Sunderland AFC,Chelsea FC,Stadium of Light,FINISHED,1 - 0,18,8,18
+98,10,2026-11-08,14:00,Ipswich Town FC,AFC Bournemouth,Portman Road Stadium,FINISHED,1 - 2,16,5,16
+99,10,2026-11-08,14:00,Brighton & Hove Albion FC,Brentford FC,The American Express Community Stadium,FINISHED,2 - 0,2,6,2
+100,10,2026-11-08,16:30,Manchester United FC,Aston Villa FC,Old Trafford,FINISHED,4 - 4,19,12,19
+101,11,2026-11-21,12:30,Manchester City FC,Fulham FC,Etihad Stadium,FINISHED,1 - 1,3,15,3
+102,11,2026-11-21,15:00,Chelsea FC,Leeds United FC,Stamford Bridge,FINISHED,1 - 4,8,7,8
+103,11,2026-11-21,15:00,Aston Villa FC,Sunderland AFC,Villa Park,FINISHED,0 - 0,12,18,12
+104,11,2026-11-21,15:00,AFC Bournemouth,Nottingham Forest FC,Vitality Stadium,FINISHED,2 - 0,5,17,5
+105,11,2026-11-21,15:00,Tottenham Hotspur FC,Ipswich Town FC,Tottenham Hotspur Stadium,FINISHED,2 - 0,10,16,10
+106,11,2026-11-21,15:00,Coventry City FC,Crystal Palace FC,Coventry Building Society Arena,FINISHED,3 - 2,14,20,14
+107,11,2026-11-21,17:30,Newcastle United FC,Arsenal FC,St. James' Park,FINISHED,2 - 2,13,1,13
+108,11,2026-11-22,14:00,Hull City AFC,Brighton & Hove Albion FC,Kingston Communications Stadium,FINISHED,2 - 0,11,2,11
+109,11,2026-11-22,16:30,Liverpool FC,Manchester United FC,Anfield,FINISHED,4 - 0,4,19,4
+110,11,2026-11-23,20:00,Brentford FC,Everton FC,Griffin Park,FINISHED,4 - 0,6,9,6
+111,12,2026-11-27,20:00,Nottingham Forest FC,Chelsea FC,The City Ground,TIMED,None - None,17,8,17
+112,12,2026-11-28,15:00,Leeds United FC,Coventry City FC,Elland Road,TIMED,None - None,7,14,7
+113,12,2026-11-28,15:00,Manchester United FC,Brentford FC,Old Trafford,TIMED,None - None,19,6,19
+114,12,2026-11-28,17:30,Ipswich Town FC,Aston Villa FC,Portman Road Stadium,TIMED,None - None,16,12,16
+115,12,2026-11-29,12:00,Everton FC,Liverpool FC,Goodison Park,TIMED,None - None,9,4,9
+116,12,2026-11-29,14:05,Fulham FC,AFC Bournemouth,Craven Cottage,TIMED,None - None,15,5,15
+117,12,2026-11-29,14:05,Brighton & Hove Albion FC,Newcastle United FC,The American Express Community Stadium,TIMED,None - None,2,13,2
+118,12,2026-11-29,14:05,Sunderland AFC,Tottenham Hotspur FC,Stadium of Light,TIMED,None - None,18,10,18
+119,12,2026-11-29,14:05,Crystal Palace FC,Hull City AFC,Selhurst Park,TIMED,None - None,20,11,20
+120,12,2026-11-29,16:30,Arsenal FC,Manchester City FC,Emirates Stadium,TIMED,None - None,1,3,1
+121,13,2026-12-01,20:00,Coventry City FC,Ipswich Town FC,Coventry Building Society Arena,TIMED,None - None,14,16,14
+122,13,2026-12-02,19:30,Liverpool FC,Sunderland AFC,Anfield,TIMED,None - None,4,18,4
+123,13,2026-12-02,19:30,Hull City AFC,Nottingham Forest FC,Kingston Communications Stadium,TIMED,None - None,11,17,11
+124,13,2026-12-02,19:30,Chelsea FC,Crystal Palace FC,Stamford Bridge,TIMED,None - None,8,20,8
+125,13,2026-12-02,19:30,Manchester City FC,Leeds United FC,Etihad Stadium,TIMED,None - None,3,7,3
+126,13,2026-12-02,20:15,Aston Villa FC,Everton FC,Villa Park,TIMED,None - None,12,9,12
+127,13,2026-12-02,20:15,Brentford FC,Arsenal FC,Griffin Park,TIMED,None - None,6,1,6
+128,13,2026-12-02,20:15,Newcastle United FC,Manchester United FC,St. James' Park,TIMED,None - None,13,19,13
+129,13,2026-12-02,20:15,AFC Bournemouth,Brighton & Hove Albion FC,Vitality Stadium,TIMED,None - None,5,2,5
+130,13,2026-12-03,20:00,Tottenham Hotspur FC,Fulham FC,Tottenham Hotspur Stadium,TIMED,None - None,10,15,10
+131,14,2026-12-05,12:30,Chelsea FC,Liverpool FC,Stamford Bridge,TIMED,None - None,8,4,8
+132,14,2026-12-05,15:00,Manchester United FC,Coventry City FC,Old Trafford,TIMED,None - None,19,14,19
+133,14,2026-12-05,15:00,Leeds United FC,Ipswich Town FC,Elland Road,TIMED,None - None,7,16,7
+134,14,2026-12-05,15:00,AFC Bournemouth,Hull City AFC,Vitality Stadium,TIMED,None - None,5,11,5
+135,14,2026-12-05,15:00,Aston Villa FC,Crystal Palace FC,Villa Park,TIMED,None - None,12,20,12
+136,14,2026-12-05,17:30,Nottingham Forest FC,Brighton & Hove Albion FC,The City Ground,TIMED,None - None,17,2,17
+137,14,2026-12-05,20:00,Brentford FC,Manchester City FC,Griffin Park,TIMED,None - None,6,3,6
+138,14,2026-12-06,14:00,Newcastle United FC,Sunderland AFC,St. James' Park,TIMED,None - None,13,18,13
+139,14,2026-12-06,14:00,Everton FC,Fulham FC,Goodison Park,TIMED,None - None,9,15,9
+140,14,2026-12-06,16:30,Tottenham Hotspur FC,Arsenal FC,Tottenham Hotspur Stadium,TIMED,None - None,10,1,10
+141,15,2026-12-12,15:00,Ipswich Town FC,Newcastle United FC,Portman Road Stadium,TIMED,None - None,16,13,16
+142,15,2026-12-12,15:00,Liverpool FC,Leeds United FC,Anfield,TIMED,None - None,4,7,4
+143,15,2026-12-12,15:00,Fulham FC,Brentford FC,Craven Cottage,TIMED,None - None,15,6,15
+144,15,2026-12-12,17:30,Manchester City FC,Chelsea FC,Etihad Stadium,TIMED,None - None,3,8,3
+145,15,2026-12-13,14:00,Sunderland AFC,Nottingham Forest FC,Stadium of Light,TIMED,None - None,18,17,18
+146,15,2026-12-13,14:00,Brighton & Hove Albion FC,Everton FC,The American Express Community Stadium,TIMED,None - None,2,9,2
+147,15,2026-12-13,14:00,Arsenal FC,AFC Bournemouth,Emirates Stadium,TIMED,None - None,1,5,1
+148,15,2026-12-13,16:30,Coventry City FC,Aston Villa FC,Coventry Building Society Arena,TIMED,None - None,14,12,14
+149,15,2026-12-13,19:00,Crystal Palace FC,Manchester United FC,Selhurst Park,TIMED,None - None,20,19,20
+150,15,2026-12-14,20:00,Hull City AFC,Tottenham Hotspur FC,Kingston Communications Stadium,TIMED,None - None,11,10,11
+151,16,2026-12-19,12:30,Brentford FC,Newcastle United FC,Griffin Park,TIMED,None - None,6,13,6
+152,16,2026-12-19,15:00,Leeds United FC,Fulham FC,Elland Road,TIMED,None - None,7,15,7
+153,16,2026-12-19,15:00,Manchester City FC,Hull City AFC,Etihad Stadium,TIMED,None - None,3,11,3
+154,16,2026-12-19,15:00,AFC Bournemouth,Coventry City FC,Vitality Stadium,TIMED,None - None,5,14,5
+155,16,2026-12-19,17:30,Liverpool FC,Tottenham Hotspur FC,Anfield,TIMED,None - None,4,10,4
+156,16,2026-12-20,14:00,Brighton & Hove Albion FC,Ipswich Town FC,The American Express Community Stadium,TIMED,None - None,2,16,2
+157,16,2026-12-20,14:00,Nottingham Forest FC,Everton FC,The City Ground,TIMED,None - None,17,9,17
+158,16,2026-12-20,14:00,Sunderland AFC,Crystal Palace FC,Stadium of Light,TIMED,None - None,18,20,18
+159,16,2026-12-20,16:30,Arsenal FC,Manchester United FC,Emirates Stadium,TIMED,None - None,1,19,1
+160,16,2026-12-21,20:00,Chelsea FC,Aston Villa FC,Stamford Bridge,TIMED,None - None,8,12,8
+161,17,2026-12-26,12:30,Aston Villa FC,Leeds United FC,Villa Park,TIMED,None - None,12,7,12
+162,17,2026-12-26,15:00,Everton FC,Sunderland AFC,Goodison Park,TIMED,None - None,9,18,9
+163,17,2026-12-26,15:00,Fulham FC,Brighton & Hove Albion FC,Craven Cottage,TIMED,None - None,15,2,15
+164,17,2026-12-26,15:00,Tottenham Hotspur FC,AFC Bournemouth,Tottenham Hotspur Stadium,TIMED,None - None,10,5,10
+165,17,2026-12-26,15:00,Ipswich Town FC,Brentford FC,Portman Road Stadium,TIMED,None - None,16,6,16
+166,17,2026-12-26,17:30,Hull City AFC,Liverpool FC,Kingston Communications Stadium,TIMED,None - None,11,4,11
+167,17,2026-12-26,20:00,Newcastle United FC,Manchester City FC,St. James' Park,TIMED,None - None,13,3,13
+168,17,2026-12-27,14:00,Coventry City FC,Chelsea FC,Coventry Building Society Arena,TIMED,None - None,14,8,14
+169,17,2026-12-27,16:30,Manchester United FC,Nottingham Forest FC,Old Trafford,TIMED,None - None,19,17,19
+170,17,2026-12-27,19:00,Crystal Palace FC,Arsenal FC,Selhurst Park,TIMED,None - None,20,1,20
+171,18,2026-12-29,19:30,Hull City AFC,Leeds United FC,Kingston Communications Stadium,TIMED,None - None,11,7,11
+172,18,2026-12-29,19:30,Tottenham Hotspur FC,Brighton & Hove Albion FC,Tottenham Hotspur Stadium,TIMED,None - None,10,2,10
+173,18,2026-12-29,20:15,Everton FC,Manchester City FC,Goodison Park,TIMED,None - None,9,3,9
+174,18,2026-12-30,19:30,Fulham FC,Arsenal FC,Craven Cottage,TIMED,None - None,15,1,15
+175,18,2026-12-30,19:30,Coventry City FC,Brentford FC,Coventry Building Society Arena,TIMED,None - None,14,6,14
+176,18,2026-12-30,19:30,Newcastle United FC,Nottingham Forest FC,St. James' Park,TIMED,None - None,13,17,13
+177,18,2026-12-30,19:30,Manchester United FC,Sunderland AFC,Old Trafford,TIMED,None - None,19,18,19
+178,18,2026-12-30,19:30,Crystal Palace FC,AFC Bournemouth,Selhurst Park,TIMED,None - None,20,5,20
+179,18,2026-12-30,20:15,Aston Villa FC,Liverpool FC,Villa Park,TIMED,None - None,12,4,12
+180,18,2026-12-30,20:15,Ipswich Town FC,Chelsea FC,Portman Road Stadium,TIMED,None - None,16,8,16
+181,19,2027-01-01,20:00,Leeds United FC,Everton FC,Elland Road,TIMED,None - None,7,9,7
+182,19,2027-01-02,12:30,Brighton & Hove Albion FC,Manchester United FC,The American Express Community Stadium,TIMED,None - None,2,19,2
+183,19,2027-01-02,15:00,Brentford FC,Crystal Palace FC,Griffin Park,TIMED,None - None,6,20,6
+184,19,2027-01-02,15:00,Arsenal FC,Ipswich Town FC,Emirates Stadium,TIMED,None - None,1,16,1
+185,19,2027-01-02,15:00,Sunderland AFC,Hull City AFC,Stadium of Light,TIMED,None - None,18,11,18
+186,19,2027-01-02,15:00,Liverpool FC,Coventry City FC,Anfield,TIMED,None - None,4,14,4
+187,19,2027-01-02,15:00,Nottingham Forest FC,Fulham FC,The City Ground,TIMED,None - None,17,15,17
+188,19,2027-01-02,17:30,AFC Bournemouth,Aston Villa FC,Vitality Stadium,TIMED,None - None,5,12,5
+189,19,2027-01-03,14:00,Chelsea FC,Newcastle United FC,Stamford Bridge,TIMED,None - None,8,13,8
+190,19,2027-01-03,16:30,Manchester City FC,Tottenham Hotspur FC,Etihad Stadium,TIMED,None - None,3,10,3
+191,20,2027-01-05,19:30,Arsenal FC,Brentford FC,Emirates Stadium,TIMED,None - None,1,6,1
+192,20,2027-01-05,19:30,Brighton & Hove Albion FC,AFC Bournemouth,The American Express Community Stadium,TIMED,None - None,2,5,2
+193,20,2027-01-05,19:30,Nottingham Forest FC,Hull City AFC,The City Ground,TIMED,None - None,17,11,17
+194,20,2027-01-05,19:30,Everton FC,Aston Villa FC,Goodison Park,TIMED,None - None,9,12,9
+195,20,2027-01-05,20:15,Sunderland AFC,Liverpool FC,Stadium of Light,TIMED,None - None,18,4,18
+196,20,2027-01-06,19:30,Fulham FC,Tottenham Hotspur FC,Craven Cottage,TIMED,None - None,15,10,15
+197,20,2027-01-06,19:30,Crystal Palace FC,Chelsea FC,Selhurst Park,TIMED,None - None,20,8,20
+198,20,2027-01-06,19:30,Ipswich Town FC,Coventry City FC,Portman Road Stadium,TIMED,None - None,16,14,16
+199,20,2027-01-06,20:15,Leeds United FC,Manchester City FC,Elland Road,TIMED,None - None,7,3,7
+200,20,2027-01-07,20:00,Manchester United FC,Newcastle United FC,Old Trafford,TIMED,None - None,19,13,19
+201,21,2027-01-16,12:30,Coventry City FC,Everton FC,Coventry Building Society Arena,TIMED,None - None,14,9,14
+202,21,2027-01-16,15:00,Manchester City FC,Nottingham Forest FC,Etihad Stadium,TIMED,None - None,3,17,3
+203,21,2027-01-16,15:00,Chelsea FC,Sunderland AFC,Stamford Bridge,TIMED,None - None,8,18,8
+204,21,2027-01-16,15:00,Liverpool FC,Crystal Palace FC,Anfield,TIMED,None - None,4,20,4
+205,21,2027-01-16,15:00,Hull City AFC,Arsenal FC,Kingston Communications Stadium,TIMED,None - None,11,1,11
+206,21,2027-01-16,15:00,Newcastle United FC,Fulham FC,St. James' Park,TIMED,None - None,13,15,13
+207,21,2027-01-16,17:30,Aston Villa FC,Manchester United FC,Villa Park,TIMED,None - None,12,19,12
+208,21,2027-01-17,14:00,AFC Bournemouth,Ipswich Town FC,Vitality Stadium,TIMED,None - None,5,16,5
+209,21,2027-01-17,16:30,Tottenham Hotspur FC,Leeds United FC,Tottenham Hotspur Stadium,TIMED,None - None,10,7,10
+210,21,2027-01-18,20:00,Brentford FC,Brighton & Hove Albion FC,Griffin Park,TIMED,None - None,6,2,6
+211,22,2027-01-23,15:00,Ipswich Town FC,Hull City AFC,Portman Road Stadium,TIMED,None - None,16,11,16
+212,22,2027-01-23,15:00,Fulham FC,Aston Villa FC,Craven Cottage,TIMED,None - None,15,12,15
+213,22,2027-01-23,17:30,Arsenal FC,Newcastle United FC,Emirates Stadium,TIMED,None - None,1,13,1
+214,22,2027-01-23,20:00,Brighton & Hove Albion FC,Manchester City FC,The American Express Community Stadium,TIMED,None - None,2,3,2
+215,22,2027-01-24,14:00,Everton FC,Brentford FC,Goodison Park,TIMED,None - None,9,6,9
+216,22,2027-01-24,14:00,Sunderland AFC,Coventry City FC,Stadium of Light,TIMED,None - None,18,14,18
+217,22,2027-01-24,14:00,Nottingham Forest FC,AFC Bournemouth,The City Ground,TIMED,None - None,17,5,17
+218,22,2027-01-24,14:00,Crystal Palace FC,Tottenham Hotspur FC,Selhurst Park,TIMED,None - None,20,10,20
+219,22,2027-01-24,16:30,Manchester United FC,Liverpool FC,Old Trafford,TIMED,None - None,19,4,19
+220,22,2027-01-25,20:00,Leeds United FC,Chelsea FC,Elland Road,TIMED,None - None,7,8,7
+221,23,2027-01-30,12:30,Liverpool FC,Everton FC,Anfield,TIMED,None - None,4,9,4
+222,23,2027-01-30,15:00,Newcastle United FC,Brighton & Hove Albion FC,St. James' Park,TIMED,None - None,13,2,13
+223,23,2027-01-30,15:00,Aston Villa FC,Ipswich Town FC,Villa Park,TIMED,None - None,12,16,12
+224,23,2027-01-30,17:30,Chelsea FC,Nottingham Forest FC,Stamford Bridge,TIMED,None - None,8,17,8
+225,23,2027-01-31,14:00,Tottenham Hotspur FC,Sunderland AFC,Tottenham Hotspur Stadium,TIMED,None - None,10,18,10
+226,23,2027-01-31,14:00,Hull City AFC,Crystal Palace FC,Kingston Communications Stadium,TIMED,None - None,11,20,11
+227,23,2027-01-31,14:00,Coventry City FC,Leeds United FC,Coventry Building Society Arena,TIMED,None - None,14,7,14
+228,23,2027-01-31,14:00,AFC Bournemouth,Fulham FC,Vitality Stadium,TIMED,None - None,5,15,5
+229,23,2027-01-31,16:30,Manchester City FC,Arsenal FC,Etihad Stadium,TIMED,None - None,3,1,3
+230,23,2027-02-01,20:00,Brentford FC,Manchester United FC,Griffin Park,TIMED,None - None,6,19,6
+231,24,2027-02-06,15:00,Arsenal FC,Liverpool FC,Emirates Stadium,TIMED,None - None,1,4,1
+232,24,2027-02-06,15:00,Brighton & Hove Albion FC,Hull City AFC,The American Express Community Stadium,TIMED,None - None,2,11,2
+233,24,2027-02-06,15:00,Sunderland AFC,Aston Villa FC,Stadium of Light,TIMED,None - None,18,12,18
+234,24,2027-02-06,15:00,Crystal Palace FC,Coventry City FC,Selhurst Park,TIMED,None - None,20,14,20
+235,24,2027-02-06,15:00,Ipswich Town FC,Tottenham Hotspur FC,Portman Road Stadium,TIMED,None - None,16,10,16
+236,24,2027-02-06,15:00,Everton FC,Newcastle United FC,Goodison Park,TIMED,None - None,9,13,9
+237,24,2027-02-06,15:00,Fulham FC,Manchester City FC,Craven Cottage,TIMED,None - None,15,3,15
+238,24,2027-02-06,15:00,Leeds United FC,AFC Bournemouth,Elland Road,TIMED,None - None,7,5,7
+239,24,2027-02-06,15:00,Manchester United FC,Chelsea FC,Old Trafford,TIMED,None - None,19,8,19
+240,24,2027-02-06,15:00,Nottingham Forest FC,Brentford FC,The City Ground,TIMED,None - None,17,6,17
+241,25,2027-02-10,20:00,Everton FC,Leeds United FC,Goodison Park,TIMED,None - None,9,7,9
+242,25,2027-02-10,20:00,Coventry City FC,Liverpool FC,Coventry Building Society Arena,TIMED,None - None,14,4,14
+243,25,2027-02-10,20:00,Hull City AFC,Sunderland AFC,Kingston Communications Stadium,TIMED,None - None,11,18,11
+244,25,2027-02-10,20:00,Aston Villa FC,AFC Bournemouth,Villa Park,TIMED,None - None,12,5,12
+245,25,2027-02-10,20:00,Crystal Palace FC,Brentford FC,Selhurst Park,TIMED,None - None,20,6,20
+246,25,2027-02-10,20:00,Newcastle United FC,Chelsea FC,St. James' Park,TIMED,None - None,13,8,13
+247,25,2027-02-10,20:00,Fulham FC,Nottingham Forest FC,Craven Cottage,TIMED,None - None,15,17,15
+248,25,2027-02-10,20:00,Tottenham Hotspur FC,Manchester City FC,Tottenham Hotspur Stadium,TIMED,None - None,10,3,10
+249,25,2027-02-10,20:00,Manchester United FC,Brighton & Hove Albion FC,Old Trafford,TIMED,None - None,19,2,19
+250,25,2027-02-10,20:00,Ipswich Town FC,Arsenal FC,Portman Road Stadium,TIMED,None - None,16,1,16
+251,26,2027-02-20,15:00,Manchester City FC,Newcastle United FC,Etihad Stadium,TIMED,None - None,3,13,3
+252,26,2027-02-20,15:00,AFC Bournemouth,Crystal Palace FC,Vitality Stadium,TIMED,None - None,5,20,5
+253,26,2027-02-20,15:00,Brentford FC,Coventry City FC,Griffin Park,TIMED,None - None,6,14,6
+254,26,2027-02-20,15:00,Chelsea FC,Ipswich Town FC,Stamford Bridge,TIMED,None - None,8,16,8
+255,26,2027-02-20,15:00,Liverpool FC,Hull City AFC,Anfield,TIMED,None - None,4,11,4
+256,26,2027-02-20,15:00,Arsenal FC,Fulham FC,Emirates Stadium,TIMED,None - None,1,15,1
+257,26,2027-02-20,15:00,Nottingham Forest FC,Manchester United FC,The City Ground,TIMED,None - None,17,19,17
+258,26,2027-02-20,15:00,Brighton & Hove Albion FC,Tottenham Hotspur FC,The American Express Community Stadium,TIMED,None - None,2,10,2
+259,26,2027-02-20,15:00,Sunderland AFC,Everton FC,Stadium of Light,TIMED,None - None,18,9,18
+260,26,2027-02-20,15:00,Leeds United FC,Aston Villa FC,Elland Road,TIMED,None - None,7,12,7
+261,27,2027-02-27,15:00,Crystal Palace FC,Sunderland AFC,Selhurst Park,TIMED,None - None,20,18,20
+262,27,2027-02-27,15:00,Manchester United FC,Arsenal FC,Old Trafford,TIMED,None - None,19,1,19
+263,27,2027-02-27,15:00,Ipswich Town FC,Brighton & Hove Albion FC,Portman Road Stadium,TIMED,None - None,16,2,16
+264,27,2027-02-27,15:00,Coventry City FC,AFC Bournemouth,Coventry Building Society Arena,TIMED,None - None,14,5,14
+265,27,2027-02-27,15:00,Everton FC,Nottingham Forest FC,Goodison Park,TIMED,None - None,9,17,9
+266,27,2027-02-27,15:00,Fulham FC,Leeds United FC,Craven Cottage,TIMED,None - None,15,7,15
+267,27,2027-02-27,15:00,Aston Villa FC,Chelsea FC,Villa Park,TIMED,None - None,12,8,12
+268,27,2027-02-27,15:00,Tottenham Hotspur FC,Liverpool FC,Tottenham Hotspur Stadium,TIMED,None - None,10,4,10
+269,27,2027-02-27,15:00,Newcastle United FC,Brentford FC,St. James' Park,TIMED,None - None,13,6,13
+270,27,2027-02-27,15:00,Hull City AFC,Manchester City FC,Kingston Communications Stadium,TIMED,None - None,11,3,11
+271,28,2027-03-03,20:00,Nottingham Forest FC,Newcastle United FC,The City Ground,TIMED,None - None,17,13,17
+272,28,2027-03-03,20:00,AFC Bournemouth,Tottenham Hotspur FC,Vitality Stadium,TIMED,None - None,5,10,5
+273,28,2027-03-03,20:00,Manchester City FC,Everton FC,Etihad Stadium,TIMED,None - None,3,9,3
+274,28,2027-03-03,20:00,Arsenal FC,Crystal Palace FC,Emirates Stadium,TIMED,None - None,1,20,1
+275,28,2027-03-03,20:00,Leeds United FC,Hull City AFC,Elland Road,TIMED,None - None,7,11,7
+276,28,2027-03-03,20:00,Sunderland AFC,Manchester United FC,Stadium of Light,TIMED,None - None,18,19,18
+277,28,2027-03-03,20:00,Liverpool FC,Aston Villa FC,Anfield,TIMED,None - None,4,12,4
+278,28,2027-03-03,20:00,Brighton & Hove Albion FC,Fulham FC,The American Express Community Stadium,TIMED,None - None,2,15,2
+279,28,2027-03-03,20:00,Brentford FC,Ipswich Town FC,Griffin Park,TIMED,None - None,6,16,6
+280,28,2027-03-03,20:00,Chelsea FC,Coventry City FC,Stamford Bridge,TIMED,None - None,8,14,8
+281,29,2027-03-13,15:00,Leeds United FC,Brighton & Hove Albion FC,Elland Road,TIMED,None - None,7,2,7
+282,29,2027-03-13,15:00,Tottenham Hotspur FC,Nottingham Forest FC,Tottenham Hotspur Stadium,TIMED,None - None,10,17,10
+283,29,2027-03-13,15:00,Crystal Palace FC,Fulham FC,Selhurst Park,TIMED,None - None,20,15,20
+284,29,2027-03-13,15:00,Liverpool FC,Ipswich Town FC,Anfield,TIMED,None - None,4,16,4
+285,29,2027-03-13,15:00,Coventry City FC,Manchester City FC,Coventry Building Society Arena,TIMED,None - None,14,3,14
+286,29,2027-03-13,15:00,AFC Bournemouth,Newcastle United FC,Vitality Stadium,TIMED,None - None,5,13,5
+287,29,2027-03-13,15:00,Chelsea FC,Arsenal FC,Stamford Bridge,TIMED,None - None,8,1,8
+288,29,2027-03-13,15:00,Aston Villa FC,Hull City AFC,Villa Park,TIMED,None - None,12,11,12
+289,29,2027-03-13,15:00,Manchester United FC,Everton FC,Old Trafford,TIMED,None - None,19,9,19
+290,29,2027-03-13,15:00,Sunderland AFC,Brentford FC,Stadium of Light,TIMED,None - None,18,6,18
+291,30,2027-03-20,15:00,Brentford FC,AFC Bournemouth,Griffin Park,TIMED,None - None,6,5,6
+292,30,2027-03-20,15:00,Brighton & Hove Albion FC,Coventry City FC,The American Express Community Stadium,TIMED,None - None,2,14,2
+293,30,2027-03-20,15:00,Manchester City FC,Manchester United FC,Etihad Stadium,TIMED,None - None,3,19,3
+294,30,2027-03-20,15:00,Ipswich Town FC,Crystal Palace FC,Portman Road Stadium,TIMED,None - None,16,20,16
+295,30,2027-03-20,15:00,Arsenal FC,Sunderland AFC,Emirates Stadium,TIMED,None - None,1,18,1
+296,30,2027-03-20,15:00,Fulham FC,Liverpool FC,Craven Cottage,TIMED,None - None,15,4,15
+297,30,2027-03-20,15:00,Hull City AFC,Chelsea FC,Kingston Communications Stadium,TIMED,None - None,11,8,11
+298,30,2027-03-20,15:00,Nottingham Forest FC,Aston Villa FC,The City Ground,TIMED,None - None,17,12,17
+299,30,2027-03-20,15:00,Everton FC,Tottenham Hotspur FC,Goodison Park,TIMED,None - None,9,10,9
+300,30,2027-03-20,15:00,Newcastle United FC,Leeds United FC,St. James' Park,TIMED,None - None,13,7,13
+301,31,2027-04-10,14:00,Sunderland AFC,Ipswich Town FC,Stadium of Light,TIMED,None - None,18,16,18
+302,31,2027-04-10,14:00,Leeds United FC,Nottingham Forest FC,Elland Road,TIMED,None - None,7,17,7
+303,31,2027-04-10,14:00,Manchester United FC,Hull City AFC,Old Trafford,TIMED,None - None,19,11,19
+304,31,2027-04-10,14:00,Chelsea FC,Fulham FC,Stamford Bridge,TIMED,None - None,8,15,8
+305,31,2027-04-10,14:00,Liverpool FC,Newcastle United FC,Anfield,TIMED,None - None,4,13,4
+306,31,2027-04-10,14:00,Coventry City FC,Arsenal FC,Coventry Building Society Arena,TIMED,None - None,14,1,14
+307,31,2027-04-10,14:00,AFC Bournemouth,Manchester City FC,Vitality Stadium,TIMED,None - None,5,3,5
+308,31,2027-04-10,14:00,Crystal Palace FC,Everton FC,Selhurst Park,TIMED,None - None,20,9,20
+309,31,2027-04-10,14:00,Tottenham Hotspur FC,Brentford FC,Tottenham Hotspur Stadium,TIMED,None - None,10,6,10
+310,31,2027-04-10,14:00,Aston Villa FC,Brighton & Hove Albion FC,Villa Park,TIMED,None - None,12,2,12
+311,32,2027-04-17,14:00,Brighton & Hove Albion FC,Chelsea FC,The American Express Community Stadium,TIMED,None - None,2,8,2
+312,32,2027-04-17,14:00,Fulham FC,Sunderland AFC,Craven Cottage,TIMED,None - None,15,18,15
+313,32,2027-04-17,14:00,Brentford FC,Leeds United FC,Griffin Park,TIMED,None - None,6,7,6
+314,32,2027-04-17,14:00,Nottingham Forest FC,Liverpool FC,The City Ground,TIMED,None - None,17,4,17
+315,32,2027-04-17,14:00,Hull City AFC,Coventry City FC,Kingston Communications Stadium,TIMED,None - None,11,14,11
+316,32,2027-04-17,14:00,Arsenal FC,Aston Villa FC,Emirates Stadium,TIMED,None - None,1,12,1
+317,32,2027-04-17,14:00,Ipswich Town FC,Manchester United FC,Portman Road Stadium,TIMED,None - None,16,19,16
+318,32,2027-04-17,14:00,Manchester City FC,Crystal Palace FC,Etihad Stadium,TIMED,None - None,3,20,3
+319,32,2027-04-17,14:00,Newcastle United FC,Tottenham Hotspur FC,St. James' Park,TIMED,None - None,13,10,13
+320,32,2027-04-17,14:00,Everton FC,AFC Bournemouth,Goodison Park,TIMED,None - None,9,5,9
+321,33,2027-04-24,14:00,Chelsea FC,Manchester City FC,Stamford Bridge,TIMED,None - None,8,3,8
+322,33,2027-04-24,14:00,AFC Bournemouth,Arsenal FC,Vitality Stadium,TIMED,None - None,5,1,5
+323,33,2027-04-24,14:00,Tottenham Hotspur FC,Hull City AFC,Tottenham Hotspur Stadium,TIMED,None - None,10,11,10
+324,33,2027-04-24,14:00,Manchester United FC,Crystal Palace FC,Old Trafford,TIMED,None - None,19,20,19
+325,33,2027-04-24,14:00,Everton FC,Brighton & Hove Albion FC,Goodison Park,TIMED,None - None,9,2,9
+326,33,2027-04-24,14:00,Nottingham Forest FC,Sunderland AFC,The City Ground,TIMED,None - None,17,18,17
+327,33,2027-04-24,14:00,Newcastle United FC,Ipswich Town FC,St. James' Park,TIMED,None - None,13,16,13
+328,33,2027-04-24,14:00,Aston Villa FC,Coventry City FC,Villa Park,TIMED,None - None,12,14,12
+329,33,2027-04-24,14:00,Brentford FC,Fulham FC,Griffin Park,TIMED,None - None,6,15,6
+330,33,2027-04-24,14:00,Leeds United FC,Liverpool FC,Elland Road,TIMED,None - None,7,4,7
+331,34,2027-05-01,14:00,Sunderland AFC,Newcastle United FC,Stadium of Light,TIMED,None - None,18,13,18
+332,34,2027-05-01,14:00,Brighton & Hove Albion FC,Nottingham Forest FC,The American Express Community Stadium,TIMED,None - None,2,17,2
+333,34,2027-05-01,14:00,Coventry City FC,Manchester United FC,Coventry Building Society Arena,TIMED,None - None,14,19,14
+334,34,2027-05-01,14:00,Hull City AFC,AFC Bournemouth,Kingston Communications Stadium,TIMED,None - None,11,5,11
+335,34,2027-05-01,14:00,Manchester City FC,Brentford FC,Etihad Stadium,TIMED,None - None,3,6,3
+336,34,2027-05-01,14:00,Fulham FC,Everton FC,Craven Cottage,TIMED,None - None,15,9,15
+337,34,2027-05-01,14:00,Liverpool FC,Chelsea FC,Anfield,TIMED,None - None,4,8,4
+338,34,2027-05-01,14:00,Arsenal FC,Tottenham Hotspur FC,Emirates Stadium,TIMED,None - None,1,10,1
+339,34,2027-05-01,14:00,Crystal Palace FC,Aston Villa FC,Selhurst Park,TIMED,None - None,20,12,20
+340,34,2027-05-01,14:00,Ipswich Town FC,Leeds United FC,Portman Road Stadium,TIMED,None - None,16,7,16
+341,35,2027-05-08,14:00,Manchester City FC,Liverpool FC,Etihad Stadium,TIMED,None - None,3,4,3
+342,35,2027-05-08,14:00,Leeds United FC,Arsenal FC,Elland Road,TIMED,None - None,7,1,7
+343,35,2027-05-08,14:00,Fulham FC,Ipswich Town FC,Craven Cottage,TIMED,None - None,15,16,15
+344,35,2027-05-08,14:00,Nottingham Forest FC,Crystal Palace FC,The City Ground,TIMED,None - None,17,20,17
+345,35,2027-05-08,14:00,Brentford FC,Aston Villa FC,Griffin Park,TIMED,None - None,6,12,6
+346,35,2027-05-08,14:00,Newcastle United FC,Coventry City FC,St. James' Park,TIMED,None - None,13,14,13
+347,35,2027-05-08,14:00,Brighton & Hove Albion FC,Sunderland AFC,The American Express Community Stadium,TIMED,None - None,2,18,2
+348,35,2027-05-08,14:00,Tottenham Hotspur FC,Chelsea FC,Tottenham Hotspur Stadium,TIMED,None - None,10,8,10
+349,35,2027-05-08,14:00,Everton FC,Hull City AFC,Goodison Park,TIMED,None - None,9,11,9
+350,35,2027-05-08,14:00,AFC Bournemouth,Manchester United FC,Vitality Stadium,TIMED,None - None,5,19,5
+351,36,2027-05-15,14:00,Hull City AFC,Fulham FC,Kingston Communications Stadium,TIMED,None - None,11,15,11
+352,36,2027-05-15,14:00,Manchester United FC,Leeds United FC,Old Trafford,TIMED,None - None,19,7,19
+353,36,2027-05-15,14:00,Crystal Palace FC,Brighton & Hove Albion FC,Selhurst Park,TIMED,None - None,20,2,20
+354,36,2027-05-15,14:00,Aston Villa FC,Newcastle United FC,Villa Park,TIMED,None - None,12,13,12
+355,36,2027-05-15,14:00,Chelsea FC,Everton FC,Stamford Bridge,TIMED,None - None,8,9,8
+356,36,2027-05-15,14:00,Coventry City FC,Tottenham Hotspur FC,Coventry Building Society Arena,TIMED,None - None,14,10,14
+357,36,2027-05-15,14:00,Sunderland AFC,AFC Bournemouth,Stadium of Light,TIMED,None - None,18,5,18
+358,36,2027-05-15,14:00,Liverpool FC,Brentford FC,Anfield,TIMED,None - None,4,6,4
+359,36,2027-05-15,14:00,Ipswich Town FC,Manchester City FC,Portman Road Stadium,TIMED,None - None,16,3,16
+360,36,2027-05-15,14:00,Arsenal FC,Nottingham Forest FC,Emirates Stadium,TIMED,None - None,1,17,1
+361,37,2027-05-23,14:00,Brentford FC,Hull City AFC,Griffin Park,TIMED,None - None,6,11,6
+362,37,2027-05-23,14:00,Newcastle United FC,Crystal Palace FC,St. James' Park,TIMED,None - None,13,20,13
+363,37,2027-05-23,14:00,Tottenham Hotspur FC,Manchester United FC,Tottenham Hotspur Stadium,TIMED,None - None,10,19,10
+364,37,2027-05-23,14:00,Leeds United FC,Sunderland AFC,Elland Road,TIMED,None - None,7,18,7
+365,37,2027-05-23,14:00,Brighton & Hove Albion FC,Liverpool FC,The American Express Community Stadium,TIMED,None - None,2,4,2
+366,37,2027-05-23,14:00,Nottingham Forest FC,Ipswich Town FC,The City Ground,TIMED,None - None,17,16,17
+367,37,2027-05-23,14:00,AFC Bournemouth,Chelsea FC,Vitality Stadium,TIMED,None - None,5,8,5
+368,37,2027-05-23,14:00,Fulham FC,Coventry City FC,Craven Cottage,TIMED,None - None,15,14,15
+369,37,2027-05-23,14:00,Everton FC,Arsenal FC,Goodison Park,TIMED,None - None,9,1,9
+370,37,2027-05-23,14:00,Manchester City FC,Aston Villa FC,Etihad Stadium,TIMED,None - None,3,12,3
+371,38,2027-05-30,15:00,Ipswich Town FC,Everton FC,Portman Road Stadium,TIMED,None - None,16,9,16
+372,38,2027-05-30,15:00,Arsenal FC,Brighton & Hove Albion FC,Emirates Stadium,TIMED,None - None,1,2,1
+373,38,2027-05-30,15:00,Liverpool FC,AFC Bournemouth,Anfield,TIMED,None - None,4,5,4
+374,38,2027-05-30,15:00,Coventry City FC,Nottingham Forest FC,Coventry Building Society Arena,TIMED,None - None,14,17,14
+375,38,2027-05-30,15:00,Aston Villa FC,Tottenham Hotspur FC,Villa Park,TIMED,None - None,12,10,12
+376,38,2027-05-30,15:00,Hull City AFC,Newcastle United FC,Kingston Communications Stadium,TIMED,None - None,11,13,11
+377,38,2027-05-30,15:00,Manchester United FC,Fulham FC,Old Trafford,TIMED,None - None,19,15,19
+378,38,2027-05-30,15:00,Sunderland AFC,Manchester City FC,Stadium of Light,TIMED,None - None,18,3,18
+379,38,2027-05-30,15:00,Chelsea FC,Brentford FC,Stamford Bridge,TIMED,None - None,8,6,8
+380,38,2027-05-30,15:00,Crystal Palace FC,Leeds United FC,Selhurst Park,TIMED,None - None,20,7,20
